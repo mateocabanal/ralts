@@ -1,0 +1,3018 @@
+[
+  {
+    "p": "vanilla",
+    "route": "mixed",
+    "files": [
+      {
+        "path": "/mixed/index.html",
+        "raw": 3393,
+        "bytes": 1283,
+        "hash": "397579f37dd88d612b6a11e9ee23ac527d516ee78f5e178d9315d8ca44a1cc15",
+        "trace": false
+      },
+      {
+        "path": "/bench.css",
+        "raw": 714,
+        "bytes": 427,
+        "hash": "a403f8e3213726e18708130152b41504869912e9e88bf364776d84b5e7ad927a",
+        "trace": false
+      },
+      {
+        "path": "/sim.js",
+        "raw": 15683,
+        "bytes": 6683,
+        "hash": "97e5338803b662bcd77aac6531f73488875033d1b1ae3e8b19eff455ada4344b",
+        "trace": true
+      }
+    ],
+    "paths": [
+      "/mixed/index.html",
+      "/bench.css"
+    ],
+    "timing": [
+      [
+        "/bench.css",
+        94,
+        181,
+        true
+      ],
+      [
+        "/favicon.ico",
+        220,
+        302,
+        true
+      ]
+    ],
+    "warm": [
+      {
+        "path": "/mixed/index.html",
+        "raw": 3393,
+        "bytes": 1283,
+        "hash": "397579f37dd88d612b6a11e9ee23ac527d516ee78f5e178d9315d8ca44a1cc15",
+        "trace": false
+      }
+    ]
+  },
+  {
+    "p": "ralts",
+    "route": "mixed",
+    "files": [
+      {
+        "path": "/mixed/index.html",
+        "raw": 3246,
+        "bytes": 1146,
+        "hash": "3121fa6736c0505d6d78436f6275fa665955548705bdca8ffa52210abfbb1b24",
+        "trace": false
+      },
+      {
+        "path": "/bench.css",
+        "raw": 714,
+        "bytes": 427,
+        "hash": "a403f8e3213726e18708130152b41504869912e9e88bf364776d84b5e7ad927a",
+        "trace": false
+      },
+      {
+        "path": "/assets/c-N6DOUWZ5.js",
+        "raw": 938,
+        "bytes": 597,
+        "hash": "575d1491bf84685015c5274d0f3b7468a575641e8e21a48861ab5d73aaa29489",
+        "trace": false
+      },
+      {
+        "path": "/assets/c-UFX7AQ3L.js",
+        "raw": 2770,
+        "bytes": 1374,
+        "hash": "39e13f9daaf977c7e5adfba89f68e49b0cd244d6e0eb7ed14057a6f61750e75f",
+        "trace": false
+      },
+      {
+        "path": "/assets/p-4R3475YG.js",
+        "raw": 579,
+        "bytes": 377,
+        "hash": "7ece6c4de26d731ad8fa70af3c8e9a1cecce87a63603eb5d68ead5cf18cf298a",
+        "trace": false
+      },
+      {
+        "path": "/assets/c-FXF3RLTP.js",
+        "raw": 15995,
+        "bytes": 6979,
+        "hash": "4dbc1d1677069698f51b119c088bb3602507ca80a99f47577e4d3120ee82fc39",
+        "trace": true
+      }
+    ],
+    "paths": [
+      "/mixed/index.html",
+      "/bench.css",
+      "/assets/c-N6DOUWZ5.js",
+      "/assets/c-UFX7AQ3L.js",
+      "/assets/p-4R3475YG.js"
+    ],
+    "timing": [
+      [
+        "/bench.css",
+        96,
+        189,
+        true
+      ],
+      [
+        "/assets/c-N6DOUWZ5.js",
+        97,
+        190,
+        true
+      ],
+      [
+        "/assets/p-4R3475YG.js",
+        97,
+        193,
+        true
+      ],
+      [
+        "/assets/c-UFX7AQ3L.js",
+        97,
+        194,
+        true
+      ],
+      [
+        "/favicon.ico",
+        231,
+        316,
+        true
+      ]
+    ],
+    "warm": [
+      {
+        "path": "/mixed/index.html",
+        "raw": 3246,
+        "bytes": 1146,
+        "hash": "3121fa6736c0505d6d78436f6275fa665955548705bdca8ffa52210abfbb1b24",
+        "trace": false
+      }
+    ]
+  },
+  {
+    "p": "astro",
+    "route": "mixed",
+    "files": [
+      {
+        "path": "/mixed/index.html",
+        "raw": 2844,
+        "bytes": 1033,
+        "hash": "cf8be869947b3b323c74ea384f191342e1f5635b7d0f88ec6ce445654de31733",
+        "trace": false
+      },
+      {
+        "path": "/bench.css",
+        "raw": 714,
+        "bytes": 427,
+        "hash": "a403f8e3213726e18708130152b41504869912e9e88bf364776d84b5e7ad927a",
+        "trace": false
+      },
+      {
+        "path": "/_astro/mixed.astro_astro_type_script_index_0_lang.BcfXwNWf.js",
+        "raw": 2501,
+        "bytes": 1177,
+        "hash": "a1ff78874ce329de3788cf32af8eee853386af8cbfc97dfd950283ca873a0e61",
+        "trace": false
+      },
+      {
+        "path": "/_astro/sim.DraS1RP3.js",
+        "raw": 15670,
+        "bytes": 6671,
+        "hash": "1430c9192aed5631bd9a08e2677e713fafd39af2964c222127a2569b6f3c6660",
+        "trace": true
+      }
+    ],
+    "paths": [
+      "/mixed/index.html",
+      "/bench.css",
+      "/_astro/mixed.astro_astro_type_script_index_0_lang.BcfXwNWf.js"
+    ],
+    "timing": [
+      [
+        "/bench.css",
+        98,
+        185,
+        true
+      ],
+      [
+        "/_astro/mixed.astro_astro_type_script_index_0_lang.BcfXwNWf.js",
+        98,
+        186,
+        true
+      ],
+      [
+        "/favicon.ico",
+        223,
+        308,
+        true
+      ]
+    ],
+    "warm": [
+      {
+        "path": "/mixed/index.html",
+        "raw": 2844,
+        "bytes": 1033,
+        "hash": "cf8be869947b3b323c74ea384f191342e1f5635b7d0f88ec6ce445654de31733",
+        "trace": false
+      }
+    ]
+  },
+  {
+    "p": "preact",
+    "route": "mixed",
+    "files": [
+      {
+        "path": "/mixed/index.html",
+        "raw": 9319,
+        "bytes": 3373,
+        "hash": "d3e045555b08621911ebac71bee016fcb3e734547cf9ffdf67570e83e71d2c37",
+        "trace": false
+      },
+      {
+        "path": "/bench.css",
+        "raw": 714,
+        "bytes": 427,
+        "hash": "a403f8e3213726e18708130152b41504869912e9e88bf364776d84b5e7ad927a",
+        "trace": false
+      },
+      {
+        "path": "/_astro/Counter.y62n5da-.js",
+        "raw": 302,
+        "bytes": 242,
+        "hash": "bf60ef1bc49c68a801ad457f2c7e1a70e401b127a9968be09f3986c39878f9ad",
+        "trace": false
+      },
+      {
+        "path": "/_astro/client.DVSJbq48.js",
+        "raw": 3359,
+        "bytes": 1659,
+        "hash": "6831baa12f4b8f86367871a98f4b94f409ee236724d2d68947dcfaf9ffda17ee",
+        "trace": false
+      },
+      {
+        "path": "/_astro/hooks.DuH2Lfse.js",
+        "raw": 2507,
+        "bytes": 1130,
+        "hash": "0b8d062b1d110b73b90c6e115feec09a5d4c9a96993842ac0c16ca6c01c69ab0",
+        "trace": false
+      },
+      {
+        "path": "/_astro/jsxRuntime.BX0JAaBQ.js",
+        "raw": 371,
+        "bytes": 279,
+        "hash": "1b814670c513633de64ffeb6f14f290267d5920a837228865e74924342021c33",
+        "trace": false
+      },
+      {
+        "path": "/_astro/preact.lbME9bd-.js",
+        "raw": 10869,
+        "bytes": 4622,
+        "hash": "37fde9b34f26ced4479cffc8eae70cac050487341ff5c8475326a0c039f7f1b2",
+        "trace": false
+      },
+      {
+        "path": "/_astro/Inspector._L6RiDl0.js",
+        "raw": 16075,
+        "bytes": 7043,
+        "hash": "6905fcd20bb57dbb35095f9f9013ba7d9a27f3aa4d59273bf6782004098e1cd3",
+        "trace": true
+      }
+    ],
+    "paths": [
+      "/mixed/index.html",
+      "/bench.css",
+      "/_astro/Counter.y62n5da-.js",
+      "/_astro/client.DVSJbq48.js",
+      "/_astro/hooks.DuH2Lfse.js",
+      "/_astro/jsxRuntime.BX0JAaBQ.js",
+      "/_astro/preact.lbME9bd-.js"
+    ],
+    "timing": [
+      [
+        "/bench.css",
+        90,
+        179,
+        true
+      ],
+      [
+        "/_astro/Counter.y62n5da-.js",
+        208,
+        296,
+        true
+      ],
+      [
+        "/_astro/client.DVSJbq48.js",
+        208,
+        299,
+        true
+      ],
+      [
+        "/favicon.ico",
+        224,
+        307,
+        true
+      ],
+      [
+        "/_astro/hooks.DuH2Lfse.js",
+        297,
+        381,
+        true
+      ],
+      [
+        "/_astro/jsxRuntime.BX0JAaBQ.js",
+        297,
+        382,
+        true
+      ],
+      [
+        "/_astro/preact.lbME9bd-.js",
+        300,
+        386,
+        true
+      ]
+    ],
+    "warm": [
+      {
+        "path": "/mixed/index.html",
+        "raw": 9319,
+        "bytes": 3373,
+        "hash": "d3e045555b08621911ebac71bee016fcb3e734547cf9ffdf67570e83e71d2c37",
+        "trace": false
+      }
+    ]
+  },
+  {
+    "p": "svelte",
+    "route": "mixed",
+    "files": [
+      {
+        "path": "/mixed/index.html",
+        "raw": 4416,
+        "bytes": 1501,
+        "hash": "ee73311ed9e675401625b7a2e52331f81c8ca625aaa7abd0e3807854255583f4",
+        "trace": false
+      },
+      {
+        "path": "/bench.css",
+        "raw": 714,
+        "bytes": 427,
+        "hash": "a403f8e3213726e18708130152b41504869912e9e88bf364776d84b5e7ad927a",
+        "trace": false
+      },
+      {
+        "path": "/_app/immutable/entry/start.BW7TndRU.js",
+        "raw": 522,
+        "bytes": 309,
+        "hash": "e0039c9997f7b2bc764cbe2fc6f11ef3924102ef3ac3088c758f706a71ecc3e7",
+        "trace": false
+      },
+      {
+        "path": "/_app/immutable/entry/payload.DSmR2FwN.js",
+        "raw": 65,
+        "bytes": 77,
+        "hash": "b7cba7b44b2397c7d28f7db4a34ec734a985e64ff27d74ddf8d9645cf814f09f",
+        "trace": false
+      },
+      {
+        "path": "/_app/immutable/chunks/Tajvzt7p.js",
+        "raw": 1726,
+        "bytes": 890,
+        "hash": "89806e8c61dffd94607ce512f481bf2dd9b0a782c95d43c16c4838217794768d",
+        "trace": false
+      },
+      {
+        "path": "/_app/immutable/chunks/0hPsAuHx.js",
+        "raw": 37555,
+        "bytes": 13822,
+        "hash": "61e730ad130b89a626c6ce35b53e0b1f29b29d0cac1b35eee005b06a77a19864",
+        "trace": false
+      },
+      {
+        "path": "/_app/immutable/chunks/BTDSd4ch.js",
+        "raw": 37682,
+        "bytes": 14487,
+        "hash": "a361acf6ac9123b55c1ea9d2b39d6bee11f8d3778bd10e43ca02ea84bf85b204",
+        "trace": false
+      },
+      {
+        "path": "/_app/immutable/chunks/CSVhhxZV.js",
+        "raw": 4381,
+        "bytes": 1960,
+        "hash": "88975c1bea276d5fa7d6c2626ee64cb23d9d917cde04df963ebfbd6ab1660dac",
+        "trace": false
+      },
+      {
+        "path": "/_app/immutable/entry/app.mNqH-ip6.js",
+        "raw": 1551,
+        "bytes": 667,
+        "hash": "67470389b7e79a307000c2cea0e99bdea73c085fbb0c3a38c585a74b0d2e55fa",
+        "trace": false
+      },
+      {
+        "path": "/_app/immutable/nodes/0.BukBZXVz.js",
+        "raw": 252,
+        "bytes": 208,
+        "hash": "5a00d71110916d9c4b6962ec369b59b291a36a74e44ee1772b7e1d9c149808b7",
+        "trace": false
+      },
+      {
+        "path": "/_app/immutable/chunks/P3Pd_6ND.js",
+        "raw": 220,
+        "bytes": 196,
+        "hash": "2c55c133304e5e5f2cccfdb0cf7de66d8ee0f14725202fd1533084fe9f2f300e",
+        "trace": false
+      },
+      {
+        "path": "/_app/immutable/nodes/4.Bt0EFg2v.js",
+        "raw": 3221,
+        "bytes": 1320,
+        "hash": "8e85f4407485ed232d99596d91106af5bc89c51e1f7526106e225f456045e871",
+        "trace": false
+      },
+      {
+        "path": "/_app/immutable/chunks/BGdQoqvk.js",
+        "raw": 38,
+        "bytes": 58,
+        "hash": "a95e7cfcd0add2e74a2721037333d16448ee68f5fde33db128a8cde79e772659",
+        "trace": false
+      },
+      {
+        "path": "/_app/immutable/chunks/BObNTjnN.js",
+        "raw": 378,
+        "bytes": 285,
+        "hash": "87e3f0717eaf657301cf1ab604b4f5803397ad1909207022ede208a5b0a23ba9",
+        "trace": false
+      },
+      {
+        "path": "/_app/immutable/nodes/1.C6vpnSQZ.js",
+        "raw": 302,
+        "bytes": 235,
+        "hash": "63f7f673a115da580d227738ff1b0946ba1c10a040d967eeaeded8ea3197eb58",
+        "trace": false
+      },
+      {
+        "path": "/_app/immutable/chunks/DraS1RP3.js",
+        "raw": 15670,
+        "bytes": 6671,
+        "hash": "1430c9192aed5631bd9a08e2677e713fafd39af2964c222127a2569b6f3c6660",
+        "trace": true
+      }
+    ],
+    "paths": [
+      "/mixed/index.html",
+      "/bench.css",
+      "/_app/immutable/entry/start.BW7TndRU.js",
+      "/_app/immutable/entry/payload.DSmR2FwN.js",
+      "/_app/immutable/chunks/Tajvzt7p.js",
+      "/_app/immutable/chunks/0hPsAuHx.js",
+      "/_app/immutable/chunks/BTDSd4ch.js",
+      "/_app/immutable/chunks/CSVhhxZV.js",
+      "/_app/immutable/entry/app.mNqH-ip6.js",
+      "/_app/immutable/nodes/0.BukBZXVz.js",
+      "/_app/immutable/chunks/P3Pd_6ND.js",
+      "/_app/immutable/nodes/4.Bt0EFg2v.js",
+      "/_app/immutable/chunks/BGdQoqvk.js",
+      "/_app/immutable/chunks/BObNTjnN.js",
+      "/_app/immutable/nodes/1.C6vpnSQZ.js"
+    ],
+    "timing": [
+      [
+        "/bench.css",
+        98,
+        189,
+        true
+      ],
+      [
+        "/_app/immutable/entry/start.BW7TndRU.js",
+        98,
+        190,
+        true
+      ],
+      [
+        "/_app/immutable/entry/payload.DSmR2FwN.js",
+        98,
+        191,
+        true
+      ],
+      [
+        "/_app/immutable/chunks/Tajvzt7p.js",
+        98,
+        192,
+        true
+      ],
+      [
+        "/_app/immutable/chunks/0hPsAuHx.js",
+        98,
+        215,
+        true
+      ],
+      [
+        "/_app/immutable/chunks/BTDSd4ch.js",
+        98,
+        216,
+        true
+      ],
+      [
+        "/_app/immutable/chunks/CSVhhxZV.js",
+        98,
+        279,
+        true
+      ],
+      [
+        "/_app/immutable/entry/app.mNqH-ip6.js",
+        98,
+        276,
+        true
+      ],
+      [
+        "/_app/immutable/nodes/0.BukBZXVz.js",
+        98,
+        276,
+        true
+      ],
+      [
+        "/_app/immutable/chunks/P3Pd_6ND.js",
+        99,
+        277,
+        true
+      ],
+      [
+        "/_app/immutable/chunks/BGdQoqvk.js",
+        99,
+        299,
+        true
+      ],
+      [
+        "/_app/immutable/nodes/4.Bt0EFg2v.js",
+        99,
+        301,
+        true
+      ],
+      [
+        "/_app/immutable/chunks/BObNTjnN.js",
+        99,
+        358,
+        true
+      ],
+      [
+        "/favicon.ico",
+        232,
+        359,
+        true
+      ],
+      [
+        "/_app/immutable/nodes/1.C6vpnSQZ.js",
+        288,
+        375,
+        true
+      ]
+    ],
+    "warm": [
+      {
+        "path": "/mixed/index.html",
+        "raw": 4416,
+        "bytes": 1501,
+        "hash": "ee73311ed9e675401625b7a2e52331f81c8ca625aaa7abd0e3807854255583f4",
+        "trace": false
+      }
+    ]
+  },
+  {
+    "p": "next",
+    "route": "mixed",
+    "files": [
+      {
+        "path": "/mixed/index.html",
+        "raw": 11608,
+        "bytes": 2817,
+        "hash": "6f9ede37025a2ecf399769543cdc5b9413745cfcbde1148a616454f352b09748",
+        "trace": false
+      },
+      {
+        "path": "/_next/static/chunks/0uyl-6artxdov.js",
+        "raw": 16905,
+        "bytes": 5990,
+        "hash": "d30f2e262e40e8a2fc439a5dbd94f50ca6b58eb91a3ef12069a9b36083eaa64f",
+        "trace": false
+      },
+      {
+        "path": "/bench.css",
+        "raw": 714,
+        "bytes": 427,
+        "hash": "a403f8e3213726e18708130152b41504869912e9e88bf364776d84b5e7ad927a",
+        "trace": false
+      },
+      {
+        "path": "/_next/static/chunks/1w998bag4a2ul.js",
+        "raw": 229533,
+        "bytes": 72258,
+        "hash": "989c48e83987ab77b87d999b5b3408923f680dd405927dcd1cded9c398e515a3",
+        "trace": false
+      },
+      {
+        "path": "/_next/static/chunks/3y4h-25f1pmpn.js",
+        "raw": 188498,
+        "bytes": 51074,
+        "hash": "d88526e040d99669ca225fb06ca2b6a9a39b6663c5094361243c41c76cbab490",
+        "trace": false
+      },
+      {
+        "path": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+        "raw": 10548,
+        "bytes": 4165,
+        "hash": "8425ce667e25694132262149b9a5bee7399eba67843103caf91300c383bf20d1",
+        "trace": false
+      },
+      {
+        "path": "/_next/static/chunks/12zzghlqdi8c5.js",
+        "raw": 13756,
+        "bytes": 3515,
+        "hash": "94683818262d28049241febb20e91adc31a7dafeb2137a3046e2b3c8a02a8d43",
+        "trace": false
+      },
+      {
+        "path": "/_next/static/chunks/3cds_on98wzqu.js",
+        "raw": 1243,
+        "bytes": 670,
+        "hash": "b399d13bb306c7b405715f5ba4f827136248fe81c05dfa0c0525dfd5b2db68be",
+        "trace": false
+      },
+      {
+        "path": "/_next/static/chunks/01pgkvy_j75v-.js",
+        "raw": 15805,
+        "bytes": 6817,
+        "hash": "153c32b841178fcbbb5e126775e5584d3df1ccdb864fda37b3e404282be1dafe",
+        "trace": true
+      }
+    ],
+    "paths": [
+      "/mixed/index.html",
+      "/_next/static/chunks/0uyl-6artxdov.js",
+      "/bench.css",
+      "/_next/static/chunks/1w998bag4a2ul.js",
+      "/_next/static/chunks/3y4h-25f1pmpn.js",
+      "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+      "/_next/static/chunks/12zzghlqdi8c5.js",
+      "/_next/static/chunks/3cds_on98wzqu.js"
+    ],
+    "timing": [
+      [
+        "/_next/static/chunks/0uyl-6artxdov.js",
+        98,
+        212,
+        true
+      ],
+      [
+        "/_next/static/chunks/3y4h-25f1pmpn.js",
+        98,
+        288,
+        true
+      ],
+      [
+        "/_next/static/chunks/1w998bag4a2ul.js",
+        98,
+        305,
+        true
+      ],
+      [
+        "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+        99,
+        206,
+        true
+      ],
+      [
+        "/_next/static/chunks/12zzghlqdi8c5.js",
+        99,
+        207,
+        true
+      ],
+      [
+        "/bench.css",
+        99,
+        191,
+        true
+      ],
+      [
+        "/_next/static/chunks/3cds_on98wzqu.js",
+        99,
+        275,
+        true
+      ],
+      [
+        "/favicon.ico",
+        418,
+        508,
+        true
+      ]
+    ],
+    "warm": [
+      {
+        "path": "/mixed/index.html",
+        "raw": 11608,
+        "bytes": 2817,
+        "hash": "6f9ede37025a2ecf399769543cdc5b9413745cfcbde1148a616454f352b09748",
+        "trace": false
+      }
+    ]
+  },
+  {
+    "p": "nuxt",
+    "route": "mixed",
+    "files": [
+      {
+        "path": "/mixed/index.html",
+        "raw": 3834,
+        "bytes": 1422,
+        "hash": "c4dae90228fe56c9e483adc5cf985e5f730d001d5bd0d73edb74a07f7c65561e",
+        "trace": false
+      },
+      {
+        "path": "/bench.css",
+        "raw": 714,
+        "bytes": 427,
+        "hash": "a403f8e3213726e18708130152b41504869912e9e88bf364776d84b5e7ad927a",
+        "trace": false
+      },
+      {
+        "path": "/mixed/_payload.json",
+        "raw": 120,
+        "bytes": 128,
+        "hash": "9e8c719bae46774fed8adb78dc260104fff1e7608359a13e6512cb8e660841c2",
+        "trace": false
+      },
+      {
+        "path": "/_nuxt/DI3SPBBF.js",
+        "raw": 169146,
+        "bytes": 61918,
+        "hash": "d6b458d6e70142c7a5714fe6f2d07288c5713be79715c8d6b563f3ad6830c22e",
+        "trace": false
+      },
+      {
+        "path": "/_nuxt/CABP_H4U.js",
+        "raw": 3190,
+        "bytes": 1293,
+        "hash": "063908cea8f44e356ba93ac956b120bf496c259a2da3df1343c8b06666bc4758",
+        "trace": false
+      },
+      {
+        "path": "/_nuxt/BVFRVFAa.js",
+        "raw": 369,
+        "bytes": 291,
+        "hash": "7732154253ce9bfd8a54e7716c6aa3384e607a06b86112d570fa9d24f3d8bc46",
+        "trace": false
+      },
+      {
+        "path": "/_nuxt/DraS1RP3.js",
+        "raw": 15670,
+        "bytes": 6671,
+        "hash": "1430c9192aed5631bd9a08e2677e713fafd39af2964c222127a2569b6f3c6660",
+        "trace": true
+      }
+    ],
+    "paths": [
+      "/mixed/index.html",
+      "/bench.css",
+      "/mixed/_payload.json",
+      "/_nuxt/DI3SPBBF.js",
+      "/_nuxt/CABP_H4U.js",
+      "/_nuxt/BVFRVFAa.js",
+      "/_nuxt/DraS1RP3.js"
+    ],
+    "timing": [
+      [
+        "/bench.css",
+        93,
+        181,
+        true
+      ],
+      [
+        "/_nuxt/BVFRVFAa.js",
+        93,
+        185,
+        true
+      ],
+      [
+        "/_nuxt/CABP_H4U.js",
+        93,
+        188,
+        true
+      ],
+      [
+        "/mixed/_payload.json",
+        93,
+        181,
+        true
+      ],
+      [
+        "/_nuxt/DI3SPBBF.js",
+        93,
+        236,
+        true
+      ],
+      [
+        "/favicon.ico",
+        261,
+        345,
+        true
+      ],
+      [
+        "/_nuxt/DraS1RP3.js",
+        305,
+        392,
+        true
+      ]
+    ],
+    "warm": [
+      {
+        "path": "/mixed/index.html",
+        "raw": 3834,
+        "bytes": 1422,
+        "hash": "c4dae90228fe56c9e483adc5cf985e5f730d001d5bd0d73edb74a07f7c65561e",
+        "trace": false
+      }
+    ]
+  },
+  {
+    "p": "vanilla",
+    "route": "many",
+    "files": [
+      {
+        "path": "/many/index.html",
+        "raw": 12052,
+        "bytes": 1450,
+        "hash": "304063dd7e5f996440e86511928735006f13351d6dde6996c25f5e8a430033d9",
+        "trace": false
+      },
+      {
+        "path": "/bench.css",
+        "raw": 714,
+        "bytes": 427,
+        "hash": "a403f8e3213726e18708130152b41504869912e9e88bf364776d84b5e7ad927a",
+        "trace": false
+      }
+    ],
+    "paths": [
+      "/many/index.html",
+      "/bench.css"
+    ],
+    "timing": [
+      [
+        "/bench.css",
+        90,
+        181,
+        true
+      ],
+      [
+        "/favicon.ico",
+        248,
+        337,
+        true
+      ]
+    ],
+    "warm": [
+      {
+        "path": "/many/index.html",
+        "raw": 12052,
+        "bytes": 1450,
+        "hash": "304063dd7e5f996440e86511928735006f13351d6dde6996c25f5e8a430033d9",
+        "trace": false
+      }
+    ]
+  },
+  {
+    "p": "ralts",
+    "route": "many",
+    "files": [
+      {
+        "path": "/many/index.html",
+        "raw": 26957,
+        "bytes": 1881,
+        "hash": "ce1a8bb15b26c54b7ff3e0d32eac173aeb7282b227d95dbb2bba2cfa510c634d",
+        "trace": false
+      },
+      {
+        "path": "/bench.css",
+        "raw": 714,
+        "bytes": 427,
+        "hash": "a403f8e3213726e18708130152b41504869912e9e88bf364776d84b5e7ad927a",
+        "trace": false
+      },
+      {
+        "path": "/assets/c-N6DOUWZ5.js",
+        "raw": 938,
+        "bytes": 597,
+        "hash": "575d1491bf84685015c5274d0f3b7468a575641e8e21a48861ab5d73aaa29489",
+        "trace": false
+      },
+      {
+        "path": "/assets/c-UFX7AQ3L.js",
+        "raw": 2770,
+        "bytes": 1374,
+        "hash": "39e13f9daaf977c7e5adfba89f68e49b0cd244d6e0eb7ed14057a6f61750e75f",
+        "trace": false
+      },
+      {
+        "path": "/assets/p-HICE3HSG.js",
+        "raw": 92,
+        "bytes": 100,
+        "hash": "895800aeb984eba4e3965ccaf71445d03f7f96c11581644067fdd931d2a0f6c9",
+        "trace": false
+      }
+    ],
+    "paths": [
+      "/many/index.html",
+      "/bench.css",
+      "/assets/c-N6DOUWZ5.js",
+      "/assets/c-UFX7AQ3L.js",
+      "/assets/p-HICE3HSG.js"
+    ],
+    "timing": [
+      [
+        "/bench.css",
+        92,
+        185,
+        true
+      ],
+      [
+        "/assets/c-N6DOUWZ5.js",
+        93,
+        187,
+        true
+      ],
+      [
+        "/assets/c-UFX7AQ3L.js",
+        93,
+        190,
+        true
+      ],
+      [
+        "/assets/p-HICE3HSG.js",
+        93,
+        189,
+        true
+      ],
+      [
+        "/favicon.ico",
+        257,
+        341,
+        true
+      ]
+    ],
+    "warm": [
+      {
+        "path": "/many/index.html",
+        "raw": 26957,
+        "bytes": 1881,
+        "hash": "ce1a8bb15b26c54b7ff3e0d32eac173aeb7282b227d95dbb2bba2cfa510c634d",
+        "trace": false
+      }
+    ]
+  },
+  {
+    "p": "astro",
+    "route": "many",
+    "files": [
+      {
+        "path": "/many/index.html",
+        "raw": 12040,
+        "bytes": 1450,
+        "hash": "f6fd422a887cda61ee3908f6a7424910282a8f916f664176f87c5ccc6d06d514",
+        "trace": false
+      },
+      {
+        "path": "/bench.css",
+        "raw": 714,
+        "bytes": 427,
+        "hash": "a403f8e3213726e18708130152b41504869912e9e88bf364776d84b5e7ad927a",
+        "trace": false
+      }
+    ],
+    "paths": [
+      "/many/index.html",
+      "/bench.css"
+    ],
+    "timing": [
+      [
+        "/bench.css",
+        90,
+        180,
+        true
+      ],
+      [
+        "/favicon.ico",
+        245,
+        330,
+        true
+      ]
+    ],
+    "warm": [
+      {
+        "path": "/many/index.html",
+        "raw": 12040,
+        "bytes": 1450,
+        "hash": "f6fd422a887cda61ee3908f6a7424910282a8f916f664176f87c5ccc6d06d514",
+        "trace": false
+      }
+    ]
+  },
+  {
+    "p": "preact",
+    "route": "many",
+    "files": [
+      {
+        "path": "/many/index.html",
+        "raw": 59995,
+        "bytes": 5525,
+        "hash": "4e626bc476f260b0829618d9900ee9e19bf9277d4f19c1a3e0a28a19f2dddd9e",
+        "trace": false
+      },
+      {
+        "path": "/bench.css",
+        "raw": 714,
+        "bytes": 427,
+        "hash": "a403f8e3213726e18708130152b41504869912e9e88bf364776d84b5e7ad927a",
+        "trace": false
+      },
+      {
+        "path": "/_astro/Counter.y62n5da-.js",
+        "raw": 302,
+        "bytes": 242,
+        "hash": "bf60ef1bc49c68a801ad457f2c7e1a70e401b127a9968be09f3986c39878f9ad",
+        "trace": false
+      },
+      {
+        "path": "/_astro/client.DVSJbq48.js",
+        "raw": 3359,
+        "bytes": 1659,
+        "hash": "6831baa12f4b8f86367871a98f4b94f409ee236724d2d68947dcfaf9ffda17ee",
+        "trace": false
+      },
+      {
+        "path": "/_astro/hooks.DuH2Lfse.js",
+        "raw": 2507,
+        "bytes": 1130,
+        "hash": "0b8d062b1d110b73b90c6e115feec09a5d4c9a96993842ac0c16ca6c01c69ab0",
+        "trace": false
+      },
+      {
+        "path": "/_astro/jsxRuntime.BX0JAaBQ.js",
+        "raw": 371,
+        "bytes": 279,
+        "hash": "1b814670c513633de64ffeb6f14f290267d5920a837228865e74924342021c33",
+        "trace": false
+      },
+      {
+        "path": "/_astro/preact.lbME9bd-.js",
+        "raw": 10869,
+        "bytes": 4622,
+        "hash": "37fde9b34f26ced4479cffc8eae70cac050487341ff5c8475326a0c039f7f1b2",
+        "trace": false
+      }
+    ],
+    "paths": [
+      "/many/index.html",
+      "/bench.css",
+      "/_astro/Counter.y62n5da-.js",
+      "/_astro/client.DVSJbq48.js",
+      "/_astro/hooks.DuH2Lfse.js",
+      "/_astro/jsxRuntime.BX0JAaBQ.js",
+      "/_astro/preact.lbME9bd-.js"
+    ],
+    "timing": [
+      [
+        "/bench.css",
+        98,
+        188,
+        true
+      ],
+      [
+        "/_astro/Counter.y62n5da-.js",
+        217,
+        306,
+        true
+      ],
+      [
+        "/_astro/client.DVSJbq48.js",
+        217,
+        308,
+        true
+      ],
+      [
+        "/favicon.ico",
+        248,
+        338,
+        true
+      ],
+      [
+        "/_astro/hooks.DuH2Lfse.js",
+        307,
+        398,
+        true
+      ],
+      [
+        "/_astro/jsxRuntime.BX0JAaBQ.js",
+        307,
+        399,
+        true
+      ],
+      [
+        "/_astro/preact.lbME9bd-.js",
+        309,
+        404,
+        true
+      ]
+    ],
+    "warm": [
+      {
+        "path": "/many/index.html",
+        "raw": 59995,
+        "bytes": 5525,
+        "hash": "4e626bc476f260b0829618d9900ee9e19bf9277d4f19c1a3e0a28a19f2dddd9e",
+        "trace": false
+      }
+    ]
+  },
+  {
+    "p": "svelte",
+    "route": "many",
+    "files": [
+      {
+        "path": "/many/index.html",
+        "raw": 14728,
+        "bytes": 1852,
+        "hash": "3622edd69a34cbbf7b2c99d70b350fd4dd950c0d9951d557c3ed2b84ce185f70",
+        "trace": false
+      },
+      {
+        "path": "/bench.css",
+        "raw": 714,
+        "bytes": 427,
+        "hash": "a403f8e3213726e18708130152b41504869912e9e88bf364776d84b5e7ad927a",
+        "trace": false
+      },
+      {
+        "path": "/_app/immutable/entry/start.BW7TndRU.js",
+        "raw": 522,
+        "bytes": 309,
+        "hash": "e0039c9997f7b2bc764cbe2fc6f11ef3924102ef3ac3088c758f706a71ecc3e7",
+        "trace": false
+      },
+      {
+        "path": "/_app/immutable/entry/payload.DSmR2FwN.js",
+        "raw": 65,
+        "bytes": 77,
+        "hash": "b7cba7b44b2397c7d28f7db4a34ec734a985e64ff27d74ddf8d9645cf814f09f",
+        "trace": false
+      },
+      {
+        "path": "/_app/immutable/chunks/Tajvzt7p.js",
+        "raw": 1726,
+        "bytes": 890,
+        "hash": "89806e8c61dffd94607ce512f481bf2dd9b0a782c95d43c16c4838217794768d",
+        "trace": false
+      },
+      {
+        "path": "/_app/immutable/chunks/0hPsAuHx.js",
+        "raw": 37555,
+        "bytes": 13822,
+        "hash": "61e730ad130b89a626c6ce35b53e0b1f29b29d0cac1b35eee005b06a77a19864",
+        "trace": false
+      },
+      {
+        "path": "/_app/immutable/chunks/BTDSd4ch.js",
+        "raw": 37682,
+        "bytes": 14487,
+        "hash": "a361acf6ac9123b55c1ea9d2b39d6bee11f8d3778bd10e43ca02ea84bf85b204",
+        "trace": false
+      },
+      {
+        "path": "/_app/immutable/chunks/CSVhhxZV.js",
+        "raw": 4381,
+        "bytes": 1960,
+        "hash": "88975c1bea276d5fa7d6c2626ee64cb23d9d917cde04df963ebfbd6ab1660dac",
+        "trace": false
+      },
+      {
+        "path": "/_app/immutable/entry/app.mNqH-ip6.js",
+        "raw": 1551,
+        "bytes": 667,
+        "hash": "67470389b7e79a307000c2cea0e99bdea73c085fbb0c3a38c585a74b0d2e55fa",
+        "trace": false
+      },
+      {
+        "path": "/_app/immutable/nodes/0.BukBZXVz.js",
+        "raw": 252,
+        "bytes": 208,
+        "hash": "5a00d71110916d9c4b6962ec369b59b291a36a74e44ee1772b7e1d9c149808b7",
+        "trace": false
+      },
+      {
+        "path": "/_app/immutable/chunks/P3Pd_6ND.js",
+        "raw": 220,
+        "bytes": 196,
+        "hash": "2c55c133304e5e5f2cccfdb0cf7de66d8ee0f14725202fd1533084fe9f2f300e",
+        "trace": false
+      },
+      {
+        "path": "/_app/immutable/nodes/3.KcJMpKHj.js",
+        "raw": 6527,
+        "bytes": 2043,
+        "hash": "0fdc1bf32cfe4b3c8ca7adc2bc5a5fb12cce3434b517e49faa65e528280e805d",
+        "trace": false
+      },
+      {
+        "path": "/_app/immutable/chunks/BGdQoqvk.js",
+        "raw": 38,
+        "bytes": 58,
+        "hash": "a95e7cfcd0add2e74a2721037333d16448ee68f5fde33db128a8cde79e772659",
+        "trace": false
+      },
+      {
+        "path": "/_app/immutable/chunks/BObNTjnN.js",
+        "raw": 378,
+        "bytes": 285,
+        "hash": "87e3f0717eaf657301cf1ab604b4f5803397ad1909207022ede208a5b0a23ba9",
+        "trace": false
+      },
+      {
+        "path": "/_app/immutable/nodes/1.C6vpnSQZ.js",
+        "raw": 302,
+        "bytes": 235,
+        "hash": "63f7f673a115da580d227738ff1b0946ba1c10a040d967eeaeded8ea3197eb58",
+        "trace": false
+      }
+    ],
+    "paths": [
+      "/many/index.html",
+      "/bench.css",
+      "/_app/immutable/entry/start.BW7TndRU.js",
+      "/_app/immutable/entry/payload.DSmR2FwN.js",
+      "/_app/immutable/chunks/Tajvzt7p.js",
+      "/_app/immutable/chunks/0hPsAuHx.js",
+      "/_app/immutable/chunks/BTDSd4ch.js",
+      "/_app/immutable/chunks/CSVhhxZV.js",
+      "/_app/immutable/entry/app.mNqH-ip6.js",
+      "/_app/immutable/nodes/0.BukBZXVz.js",
+      "/_app/immutable/chunks/P3Pd_6ND.js",
+      "/_app/immutable/nodes/3.KcJMpKHj.js",
+      "/_app/immutable/chunks/BGdQoqvk.js",
+      "/_app/immutable/chunks/BObNTjnN.js",
+      "/_app/immutable/nodes/1.C6vpnSQZ.js"
+    ],
+    "timing": [
+      [
+        "/bench.css",
+        98,
+        189,
+        true
+      ],
+      [
+        "/_app/immutable/entry/start.BW7TndRU.js",
+        98,
+        191,
+        true
+      ],
+      [
+        "/_app/immutable/entry/payload.DSmR2FwN.js",
+        98,
+        192,
+        true
+      ],
+      [
+        "/_app/immutable/chunks/Tajvzt7p.js",
+        99,
+        193,
+        true
+      ],
+      [
+        "/_app/immutable/chunks/0hPsAuHx.js",
+        99,
+        216,
+        true
+      ],
+      [
+        "/_app/immutable/chunks/BTDSd4ch.js",
+        99,
+        217,
+        true
+      ],
+      [
+        "/_app/immutable/chunks/CSVhhxZV.js",
+        99,
+        279,
+        true
+      ],
+      [
+        "/_app/immutable/entry/app.mNqH-ip6.js",
+        100,
+        276,
+        true
+      ],
+      [
+        "/_app/immutable/nodes/0.BukBZXVz.js",
+        100,
+        277,
+        true
+      ],
+      [
+        "/_app/immutable/chunks/P3Pd_6ND.js",
+        100,
+        278,
+        true
+      ],
+      [
+        "/_app/immutable/chunks/BGdQoqvk.js",
+        100,
+        299,
+        true
+      ],
+      [
+        "/_app/immutable/nodes/3.KcJMpKHj.js",
+        100,
+        300,
+        true
+      ],
+      [
+        "/_app/immutable/chunks/BObNTjnN.js",
+        100,
+        358,
+        true
+      ],
+      [
+        "/favicon.ico",
+        236,
+        360,
+        true
+      ],
+      [
+        "/_app/immutable/nodes/1.C6vpnSQZ.js",
+        289,
+        374,
+        true
+      ]
+    ],
+    "warm": [
+      {
+        "path": "/many/index.html",
+        "raw": 14728,
+        "bytes": 1852,
+        "hash": "3622edd69a34cbbf7b2c99d70b350fd4dd950c0d9951d557c3ed2b84ce185f70",
+        "trace": false
+      }
+    ]
+  },
+  {
+    "p": "next",
+    "route": "many",
+    "files": [
+      {
+        "path": "/many/index.html",
+        "raw": 25594,
+        "bytes": 3573,
+        "hash": "fce4be9cac139a1629456884f197b1209ee0485514e15c8df4b119aa1f7809e4",
+        "trace": false
+      },
+      {
+        "path": "/_next/static/chunks/0uyl-6artxdov.js",
+        "raw": 16905,
+        "bytes": 5990,
+        "hash": "d30f2e262e40e8a2fc439a5dbd94f50ca6b58eb91a3ef12069a9b36083eaa64f",
+        "trace": false
+      },
+      {
+        "path": "/bench.css",
+        "raw": 714,
+        "bytes": 427,
+        "hash": "a403f8e3213726e18708130152b41504869912e9e88bf364776d84b5e7ad927a",
+        "trace": false
+      },
+      {
+        "path": "/_next/static/chunks/1w998bag4a2ul.js",
+        "raw": 229533,
+        "bytes": 72258,
+        "hash": "989c48e83987ab77b87d999b5b3408923f680dd405927dcd1cded9c398e515a3",
+        "trace": false
+      },
+      {
+        "path": "/_next/static/chunks/3y4h-25f1pmpn.js",
+        "raw": 188498,
+        "bytes": 51074,
+        "hash": "d88526e040d99669ca225fb06ca2b6a9a39b6663c5094361243c41c76cbab490",
+        "trace": false
+      },
+      {
+        "path": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+        "raw": 10548,
+        "bytes": 4165,
+        "hash": "8425ce667e25694132262149b9a5bee7399eba67843103caf91300c383bf20d1",
+        "trace": false
+      },
+      {
+        "path": "/_next/static/chunks/12zzghlqdi8c5.js",
+        "raw": 13756,
+        "bytes": 3515,
+        "hash": "94683818262d28049241febb20e91adc31a7dafeb2137a3046e2b3c8a02a8d43",
+        "trace": false
+      },
+      {
+        "path": "/_next/static/chunks/381goqc76ouki.js",
+        "raw": 447,
+        "bytes": 322,
+        "hash": "4921d65c1137867b9b3a6d35acde503c92cae7766cb81667a98ab794905c1fd9",
+        "trace": false
+      }
+    ],
+    "paths": [
+      "/many/index.html",
+      "/_next/static/chunks/0uyl-6artxdov.js",
+      "/bench.css",
+      "/_next/static/chunks/1w998bag4a2ul.js",
+      "/_next/static/chunks/3y4h-25f1pmpn.js",
+      "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+      "/_next/static/chunks/12zzghlqdi8c5.js",
+      "/_next/static/chunks/381goqc76ouki.js"
+    ],
+    "timing": [
+      [
+        "/_next/static/chunks/0uyl-6artxdov.js",
+        98,
+        200,
+        true
+      ],
+      [
+        "/_next/static/chunks/1w998bag4a2ul.js",
+        99,
+        298,
+        true
+      ],
+      [
+        "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+        99,
+        203,
+        true
+      ],
+      [
+        "/_next/static/chunks/3y4h-25f1pmpn.js",
+        99,
+        282,
+        true
+      ],
+      [
+        "/_next/static/chunks/12zzghlqdi8c5.js",
+        99,
+        205,
+        true
+      ],
+      [
+        "/_next/static/chunks/381goqc76ouki.js",
+        99,
+        268,
+        true
+      ],
+      [
+        "/bench.css",
+        99,
+        184,
+        true
+      ],
+      [
+        "/favicon.ico",
+        403,
+        492,
+        true
+      ]
+    ],
+    "warm": [
+      {
+        "path": "/many/index.html",
+        "raw": 25594,
+        "bytes": 3573,
+        "hash": "fce4be9cac139a1629456884f197b1209ee0485514e15c8df4b119aa1f7809e4",
+        "trace": false
+      }
+    ]
+  },
+  {
+    "p": "nuxt",
+    "route": "many",
+    "files": [
+      {
+        "path": "/many/index.html",
+        "raw": 12783,
+        "bytes": 1727,
+        "hash": "1ae7722dcc34fe0349c71285bbfffb266d95c18a1268c9aa79a3b636b39bbca6",
+        "trace": false
+      },
+      {
+        "path": "/bench.css",
+        "raw": 714,
+        "bytes": 427,
+        "hash": "a403f8e3213726e18708130152b41504869912e9e88bf364776d84b5e7ad927a",
+        "trace": false
+      },
+      {
+        "path": "/many/_payload.json",
+        "raw": 120,
+        "bytes": 128,
+        "hash": "9e8c719bae46774fed8adb78dc260104fff1e7608359a13e6512cb8e660841c2",
+        "trace": false
+      },
+      {
+        "path": "/_nuxt/DI3SPBBF.js",
+        "raw": 169146,
+        "bytes": 61918,
+        "hash": "d6b458d6e70142c7a5714fe6f2d07288c5713be79715c8d6b563f3ad6830c22e",
+        "trace": false
+      },
+      {
+        "path": "/_nuxt/B7rtXTAH.js",
+        "raw": 4534,
+        "bytes": 1218,
+        "hash": "2290d66f79e86a205fb4a6eb8dc73bb09b8fe555c8b8c6e255bbdcb5e6bb162b",
+        "trace": false
+      },
+      {
+        "path": "/_nuxt/BVFRVFAa.js",
+        "raw": 369,
+        "bytes": 291,
+        "hash": "7732154253ce9bfd8a54e7716c6aa3384e607a06b86112d570fa9d24f3d8bc46",
+        "trace": false
+      }
+    ],
+    "paths": [
+      "/many/index.html",
+      "/bench.css",
+      "/many/_payload.json",
+      "/_nuxt/DI3SPBBF.js",
+      "/_nuxt/B7rtXTAH.js",
+      "/_nuxt/BVFRVFAa.js"
+    ],
+    "timing": [
+      [
+        "/bench.css",
+        90,
+        176,
+        true
+      ],
+      [
+        "/many/_payload.json",
+        91,
+        178,
+        true
+      ],
+      [
+        "/_nuxt/DI3SPBBF.js",
+        91,
+        230,
+        true
+      ],
+      [
+        "/_nuxt/B7rtXTAH.js",
+        91,
+        180,
+        true
+      ],
+      [
+        "/_nuxt/BVFRVFAa.js",
+        91,
+        181,
+        true
+      ],
+      [
+        "/favicon.ico",
+        256,
+        342,
+        true
+      ]
+    ],
+    "warm": [
+      {
+        "path": "/many/index.html",
+        "raw": 12783,
+        "bytes": 1727,
+        "hash": "1ae7722dcc34fe0349c71285bbfffb266d95c18a1268c9aa79a3b636b39bbca6",
+        "trace": false
+      }
+    ]
+  },
+  {
+    "p": "packed",
+    "route": "many",
+    "files": [
+      {
+        "path": "/many/index.html",
+        "raw": 26835,
+        "bytes": 1832,
+        "hash": "d1bb7404a89849e9bfccfd0d151d2fdb1d596fa230deb6050ae7345b435ccd6e",
+        "trace": false
+      },
+      {
+        "path": "/bench.css",
+        "raw": 714,
+        "bytes": 427,
+        "hash": "a403f8e3213726e18708130152b41504869912e9e88bf364776d84b5e7ad927a",
+        "trace": false
+      },
+      {
+        "path": "/many/packed.js",
+        "raw": 3616,
+        "bytes": 1774,
+        "hash": "e4201f0f82f5ef21d64c686306a718f042b44acc3f12f19384280ea33bf10280",
+        "trace": false
+      }
+    ],
+    "paths": [
+      "/many/index.html",
+      "/bench.css",
+      "/many/packed.js"
+    ],
+    "timing": [
+      [
+        "/bench.css",
+        91,
+        180,
+        true
+      ],
+      [
+        "/many/packed.js",
+        91,
+        182,
+        true
+      ],
+      [
+        "/favicon.ico",
+        253,
+        343,
+        true
+      ]
+    ],
+    "warm": [
+      {
+        "path": "/many/index.html",
+        "raw": 26835,
+        "bytes": 1832,
+        "hash": "d1bb7404a89849e9bfccfd0d151d2fdb1d596fa230deb6050ae7345b435ccd6e",
+        "trace": false
+      }
+    ]
+  },
+  {
+    "p": "inline",
+    "route": "many",
+    "files": [
+      {
+        "path": "/many/index.html",
+        "raw": 30435,
+        "bytes": 3631,
+        "hash": "d03355ed83506ef60b5ceaee6595dd7f0976d42bdd033d3ccdc32f32e892411d",
+        "trace": false
+      },
+      {
+        "path": "/bench.css",
+        "raw": 714,
+        "bytes": 427,
+        "hash": "a403f8e3213726e18708130152b41504869912e9e88bf364776d84b5e7ad927a",
+        "trace": false
+      }
+    ],
+    "paths": [
+      "/many/index.html",
+      "/bench.css"
+    ],
+    "timing": [
+      [
+        "/bench.css",
+        96,
+        187,
+        true
+      ],
+      [
+        "/favicon.ico",
+        257,
+        346,
+        true
+      ]
+    ],
+    "warm": [
+      {
+        "path": "/many/index.html",
+        "raw": 30435,
+        "bytes": 3631,
+        "hash": "d03355ed83506ef60b5ceaee6595dd7f0976d42bdd033d3ccdc32f32e892411d",
+        "trace": false
+      }
+    ]
+  },
+  {
+    "p": "vanilla",
+    "route": "article",
+    "files": [
+      {
+        "path": "/article/index.html",
+        "raw": 2461,
+        "bytes": 840,
+        "hash": "153be0ebad29873f1fdd5dba09c0d7d29ec1fd828fcff9b19534340446939680",
+        "trace": false
+      },
+      {
+        "path": "/bench.css",
+        "raw": 714,
+        "bytes": 427,
+        "hash": "a403f8e3213726e18708130152b41504869912e9e88bf364776d84b5e7ad927a",
+        "trace": false
+      }
+    ],
+    "paths": [
+      "/article/index.html",
+      "/bench.css"
+    ],
+    "timing": [
+      [
+        "/bench.css",
+        98,
+        190,
+        true
+      ],
+      [
+        "/favicon.ico",
+        220,
+        304,
+        true
+      ]
+    ],
+    "warm": [
+      {
+        "path": "/article/index.html",
+        "raw": 2461,
+        "bytes": 840,
+        "hash": "153be0ebad29873f1fdd5dba09c0d7d29ec1fd828fcff9b19534340446939680",
+        "trace": false
+      }
+    ]
+  },
+  {
+    "p": "ralts",
+    "route": "article",
+    "files": [
+      {
+        "path": "/article/index.html",
+        "raw": 2458,
+        "bytes": 840,
+        "hash": "be96a8175802bb8113b57ebbfd2fa2a91a191a09c5acb1905911501a5988127f",
+        "trace": false
+      },
+      {
+        "path": "/bench.css",
+        "raw": 714,
+        "bytes": 427,
+        "hash": "a403f8e3213726e18708130152b41504869912e9e88bf364776d84b5e7ad927a",
+        "trace": false
+      }
+    ],
+    "paths": [
+      "/article/index.html",
+      "/bench.css"
+    ],
+    "timing": [
+      [
+        "/bench.css",
+        99,
+        190,
+        true
+      ],
+      [
+        "/favicon.ico",
+        220,
+        307,
+        true
+      ]
+    ],
+    "warm": [
+      {
+        "path": "/article/index.html",
+        "raw": 2458,
+        "bytes": 840,
+        "hash": "be96a8175802bb8113b57ebbfd2fa2a91a191a09c5acb1905911501a5988127f",
+        "trace": false
+      }
+    ]
+  },
+  {
+    "p": "astro",
+    "route": "article",
+    "files": [
+      {
+        "path": "/article/index.html",
+        "raw": 2458,
+        "bytes": 844,
+        "hash": "397127896266689c11e5ba3de4830610927bc28a1250038b2551c091b29054ae",
+        "trace": false
+      },
+      {
+        "path": "/bench.css",
+        "raw": 714,
+        "bytes": 427,
+        "hash": "a403f8e3213726e18708130152b41504869912e9e88bf364776d84b5e7ad927a",
+        "trace": false
+      }
+    ],
+    "paths": [
+      "/article/index.html",
+      "/bench.css"
+    ],
+    "timing": [
+      [
+        "/bench.css",
+        101,
+        186,
+        true
+      ],
+      [
+        "/favicon.ico",
+        214,
+        296,
+        true
+      ]
+    ],
+    "warm": [
+      {
+        "path": "/article/index.html",
+        "raw": 2458,
+        "bytes": 844,
+        "hash": "397127896266689c11e5ba3de4830610927bc28a1250038b2551c091b29054ae",
+        "trace": false
+      }
+    ]
+  },
+  {
+    "p": "preact",
+    "route": "article",
+    "files": [
+      {
+        "path": "/article/index.html",
+        "raw": 2458,
+        "bytes": 844,
+        "hash": "397127896266689c11e5ba3de4830610927bc28a1250038b2551c091b29054ae",
+        "trace": false
+      },
+      {
+        "path": "/bench.css",
+        "raw": 714,
+        "bytes": 427,
+        "hash": "a403f8e3213726e18708130152b41504869912e9e88bf364776d84b5e7ad927a",
+        "trace": false
+      }
+    ],
+    "paths": [
+      "/article/index.html",
+      "/bench.css"
+    ],
+    "timing": [
+      [
+        "/bench.css",
+        97,
+        191,
+        true
+      ],
+      [
+        "/favicon.ico",
+        219,
+        308,
+        true
+      ]
+    ],
+    "warm": [
+      {
+        "path": "/article/index.html",
+        "raw": 2458,
+        "bytes": 844,
+        "hash": "397127896266689c11e5ba3de4830610927bc28a1250038b2551c091b29054ae",
+        "trace": false
+      }
+    ]
+  },
+  {
+    "p": "svelte",
+    "route": "article",
+    "files": [
+      {
+        "path": "/article/index.html",
+        "raw": 2645,
+        "bytes": 899,
+        "hash": "42f34c9af5b24c6aa5310067f2186ce460ce0aeeaf19429cd6c29f091ecdb18b",
+        "trace": false
+      },
+      {
+        "path": "/bench.css",
+        "raw": 714,
+        "bytes": 427,
+        "hash": "a403f8e3213726e18708130152b41504869912e9e88bf364776d84b5e7ad927a",
+        "trace": false
+      }
+    ],
+    "paths": [
+      "/article/index.html",
+      "/bench.css"
+    ],
+    "timing": [
+      [
+        "/bench.css",
+        98,
+        190,
+        true
+      ],
+      [
+        "/favicon.ico",
+        219,
+        306,
+        true
+      ]
+    ],
+    "warm": [
+      {
+        "path": "/article/index.html",
+        "raw": 2645,
+        "bytes": 899,
+        "hash": "42f34c9af5b24c6aa5310067f2186ce460ce0aeeaf19429cd6c29f091ecdb18b",
+        "trace": false
+      }
+    ]
+  },
+  {
+    "p": "next",
+    "route": "article",
+    "files": [
+      {
+        "path": "/article/index.html",
+        "raw": 10805,
+        "bytes": 2581,
+        "hash": "5b9c5b5071b8d14fc03a495eebd486854faed202934822d01c72f0e648b9c29f",
+        "trace": false
+      },
+      {
+        "path": "/_next/static/chunks/0uyl-6artxdov.js",
+        "raw": 16905,
+        "bytes": 5990,
+        "hash": "d30f2e262e40e8a2fc439a5dbd94f50ca6b58eb91a3ef12069a9b36083eaa64f",
+        "trace": false
+      },
+      {
+        "path": "/bench.css",
+        "raw": 714,
+        "bytes": 427,
+        "hash": "a403f8e3213726e18708130152b41504869912e9e88bf364776d84b5e7ad927a",
+        "trace": false
+      },
+      {
+        "path": "/_next/static/chunks/1w998bag4a2ul.js",
+        "raw": 229533,
+        "bytes": 72258,
+        "hash": "989c48e83987ab77b87d999b5b3408923f680dd405927dcd1cded9c398e515a3",
+        "trace": false
+      },
+      {
+        "path": "/_next/static/chunks/3y4h-25f1pmpn.js",
+        "raw": 188498,
+        "bytes": 51074,
+        "hash": "d88526e040d99669ca225fb06ca2b6a9a39b6663c5094361243c41c76cbab490",
+        "trace": false
+      },
+      {
+        "path": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+        "raw": 10548,
+        "bytes": 4165,
+        "hash": "8425ce667e25694132262149b9a5bee7399eba67843103caf91300c383bf20d1",
+        "trace": false
+      },
+      {
+        "path": "/_next/static/chunks/12zzghlqdi8c5.js",
+        "raw": 13756,
+        "bytes": 3515,
+        "hash": "94683818262d28049241febb20e91adc31a7dafeb2137a3046e2b3c8a02a8d43",
+        "trace": false
+      }
+    ],
+    "paths": [
+      "/article/index.html",
+      "/_next/static/chunks/0uyl-6artxdov.js",
+      "/bench.css",
+      "/_next/static/chunks/1w998bag4a2ul.js",
+      "/_next/static/chunks/3y4h-25f1pmpn.js",
+      "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+      "/_next/static/chunks/12zzghlqdi8c5.js"
+    ],
+    "timing": [
+      [
+        "/_next/static/chunks/0uyl-6artxdov.js",
+        97,
+        212,
+        true
+      ],
+      [
+        "/_next/static/chunks/3y4h-25f1pmpn.js",
+        98,
+        287,
+        true
+      ],
+      [
+        "/_next/static/chunks/1w998bag4a2ul.js",
+        98,
+        304,
+        true
+      ],
+      [
+        "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+        99,
+        207,
+        true
+      ],
+      [
+        "/_next/static/chunks/12zzghlqdi8c5.js",
+        99,
+        208,
+        true
+      ],
+      [
+        "/bench.css",
+        99,
+        191,
+        true
+      ],
+      [
+        "/favicon.ico",
+        394,
+        478,
+        true
+      ]
+    ],
+    "warm": [
+      {
+        "path": "/article/index.html",
+        "raw": 10805,
+        "bytes": 2581,
+        "hash": "5b9c5b5071b8d14fc03a495eebd486854faed202934822d01c72f0e648b9c29f",
+        "trace": false
+      }
+    ]
+  },
+  {
+    "p": "nuxt",
+    "route": "article",
+    "files": [
+      {
+        "path": "/article/index.html",
+        "raw": 3367,
+        "bytes": 1249,
+        "hash": "42fa8a64a7c30b4302850a0fd3a0c5b5243cb5e27266c9d54f4064166b6eda59",
+        "trace": false
+      },
+      {
+        "path": "/bench.css",
+        "raw": 714,
+        "bytes": 427,
+        "hash": "a403f8e3213726e18708130152b41504869912e9e88bf364776d84b5e7ad927a",
+        "trace": false
+      },
+      {
+        "path": "/article/_payload.json",
+        "raw": 120,
+        "bytes": 128,
+        "hash": "28fee865d8cac364783423e1b9f217fa8325fc441bd03c51fb049e312b48025b",
+        "trace": false
+      },
+      {
+        "path": "/_nuxt/DI3SPBBF.js",
+        "raw": 169146,
+        "bytes": 61918,
+        "hash": "d6b458d6e70142c7a5714fe6f2d07288c5713be79715c8d6b563f3ad6830c22e",
+        "trace": false
+      },
+      {
+        "path": "/_nuxt/DWqJsvy3.js",
+        "raw": 2396,
+        "bytes": 846,
+        "hash": "2c0c43c99d6ec01e70c1b616027fb845100f17184d7131704237d573aae5ce80",
+        "trace": false
+      }
+    ],
+    "paths": [
+      "/article/index.html",
+      "/bench.css",
+      "/article/_payload.json",
+      "/_nuxt/DI3SPBBF.js",
+      "/_nuxt/DWqJsvy3.js"
+    ],
+    "timing": [
+      [
+        "/bench.css",
+        92,
+        181,
+        true
+      ],
+      [
+        "/_nuxt/DWqJsvy3.js",
+        93,
+        184,
+        true
+      ],
+      [
+        "/article/_payload.json",
+        93,
+        182,
+        true
+      ],
+      [
+        "/_nuxt/DI3SPBBF.js",
+        93,
+        234,
+        true
+      ],
+      [
+        "/favicon.ico",
+        259,
+        350,
+        true
+      ]
+    ],
+    "warm": [
+      {
+        "path": "/article/index.html",
+        "raw": 3367,
+        "bytes": 1249,
+        "hash": "42fa8a64a7c30b4302850a0fd3a0c5b5243cb5e27266c9d54f4064166b6eda59",
+        "trace": false
+      }
+    ]
+  },
+  {
+    "p": "vanilla",
+    "route": "pair",
+    "files": [
+      {
+        "path": "/pair/index.html",
+        "raw": 2847,
+        "bytes": 1036,
+        "hash": "844a0d5c375aea17a5c71c8dc393e9728a7f3dbc46d1c7e40cf5b134212cdcaf",
+        "trace": false
+      },
+      {
+        "path": "/bench.css",
+        "raw": 714,
+        "bytes": 427,
+        "hash": "a403f8e3213726e18708130152b41504869912e9e88bf364776d84b5e7ad927a",
+        "trace": false
+      }
+    ],
+    "paths": [
+      "/pair/index.html",
+      "/bench.css"
+    ],
+    "timing": [
+      [
+        "/bench.css",
+        93,
+        178,
+        true
+      ],
+      [
+        "/favicon.ico",
+        216,
+        304,
+        true
+      ]
+    ],
+    "warm": [
+      {
+        "path": "/pair/index.html",
+        "raw": 2847,
+        "bytes": 1036,
+        "hash": "844a0d5c375aea17a5c71c8dc393e9728a7f3dbc46d1c7e40cf5b134212cdcaf",
+        "trace": false
+      }
+    ]
+  },
+  {
+    "p": "ralts",
+    "route": "pair",
+    "files": [
+      {
+        "path": "/pair/index.html",
+        "raw": 3003,
+        "bytes": 1035,
+        "hash": "86e2c032ebf0aebd616d2c44c8e54c4aee3a2541efb23adf4d86560885234ebe",
+        "trace": false
+      },
+      {
+        "path": "/bench.css",
+        "raw": 714,
+        "bytes": 427,
+        "hash": "a403f8e3213726e18708130152b41504869912e9e88bf364776d84b5e7ad927a",
+        "trace": false
+      },
+      {
+        "path": "/assets/c-N6DOUWZ5.js",
+        "raw": 938,
+        "bytes": 597,
+        "hash": "575d1491bf84685015c5274d0f3b7468a575641e8e21a48861ab5d73aaa29489",
+        "trace": false
+      },
+      {
+        "path": "/assets/c-UFX7AQ3L.js",
+        "raw": 2770,
+        "bytes": 1374,
+        "hash": "39e13f9daaf977c7e5adfba89f68e49b0cd244d6e0eb7ed14057a6f61750e75f",
+        "trace": false
+      },
+      {
+        "path": "/assets/p-YJPO4UDS.js",
+        "raw": 92,
+        "bytes": 100,
+        "hash": "895800aeb984eba4e3965ccaf71445d03f7f96c11581644067fdd931d2a0f6c9",
+        "trace": false
+      }
+    ],
+    "paths": [
+      "/pair/index.html",
+      "/bench.css",
+      "/assets/c-N6DOUWZ5.js",
+      "/assets/c-UFX7AQ3L.js",
+      "/assets/p-YJPO4UDS.js"
+    ],
+    "timing": [
+      [
+        "/bench.css",
+        94,
+        178,
+        true
+      ],
+      [
+        "/assets/c-N6DOUWZ5.js",
+        94,
+        179,
+        true
+      ],
+      [
+        "/assets/c-UFX7AQ3L.js",
+        94,
+        183,
+        true
+      ],
+      [
+        "/assets/p-YJPO4UDS.js",
+        95,
+        182,
+        true
+      ],
+      [
+        "/favicon.ico",
+        220,
+        307,
+        true
+      ]
+    ],
+    "warm": [
+      {
+        "path": "/pair/index.html",
+        "raw": 3003,
+        "bytes": 1035,
+        "hash": "86e2c032ebf0aebd616d2c44c8e54c4aee3a2541efb23adf4d86560885234ebe",
+        "trace": false
+      }
+    ]
+  },
+  {
+    "p": "astro",
+    "route": "pair",
+    "files": [
+      {
+        "path": "/pair/index.html",
+        "raw": 2835,
+        "bytes": 1037,
+        "hash": "b898759e46f3bac46f82b55c15b1754cd009ac652a7a9927e444eeaac3ef3c21",
+        "trace": false
+      },
+      {
+        "path": "/bench.css",
+        "raw": 714,
+        "bytes": 427,
+        "hash": "a403f8e3213726e18708130152b41504869912e9e88bf364776d84b5e7ad927a",
+        "trace": false
+      }
+    ],
+    "paths": [
+      "/pair/index.html",
+      "/bench.css"
+    ],
+    "timing": [
+      [
+        "/bench.css",
+        99,
+        190,
+        true
+      ],
+      [
+        "/favicon.ico",
+        227,
+        309,
+        true
+      ]
+    ],
+    "warm": [
+      {
+        "path": "/pair/index.html",
+        "raw": 2835,
+        "bytes": 1037,
+        "hash": "b898759e46f3bac46f82b55c15b1754cd009ac652a7a9927e444eeaac3ef3c21",
+        "trace": false
+      }
+    ]
+  },
+  {
+    "p": "preact",
+    "route": "pair",
+    "files": [
+      {
+        "path": "/pair/index.html",
+        "raw": 8428,
+        "bytes": 3092,
+        "hash": "a8efec4794ccd6981b7d2d183ccd906dd5508f786f775c3dac62712bf05c7808",
+        "trace": false
+      },
+      {
+        "path": "/bench.css",
+        "raw": 714,
+        "bytes": 427,
+        "hash": "a403f8e3213726e18708130152b41504869912e9e88bf364776d84b5e7ad927a",
+        "trace": false
+      },
+      {
+        "path": "/_astro/Counter.y62n5da-.js",
+        "raw": 302,
+        "bytes": 242,
+        "hash": "bf60ef1bc49c68a801ad457f2c7e1a70e401b127a9968be09f3986c39878f9ad",
+        "trace": false
+      },
+      {
+        "path": "/_astro/client.DVSJbq48.js",
+        "raw": 3359,
+        "bytes": 1659,
+        "hash": "6831baa12f4b8f86367871a98f4b94f409ee236724d2d68947dcfaf9ffda17ee",
+        "trace": false
+      },
+      {
+        "path": "/_astro/hooks.DuH2Lfse.js",
+        "raw": 2507,
+        "bytes": 1130,
+        "hash": "0b8d062b1d110b73b90c6e115feec09a5d4c9a96993842ac0c16ca6c01c69ab0",
+        "trace": false
+      },
+      {
+        "path": "/_astro/jsxRuntime.BX0JAaBQ.js",
+        "raw": 371,
+        "bytes": 279,
+        "hash": "1b814670c513633de64ffeb6f14f290267d5920a837228865e74924342021c33",
+        "trace": false
+      },
+      {
+        "path": "/_astro/preact.lbME9bd-.js",
+        "raw": 10869,
+        "bytes": 4622,
+        "hash": "37fde9b34f26ced4479cffc8eae70cac050487341ff5c8475326a0c039f7f1b2",
+        "trace": false
+      }
+    ],
+    "paths": [
+      "/pair/index.html",
+      "/bench.css",
+      "/_astro/Counter.y62n5da-.js",
+      "/_astro/client.DVSJbq48.js",
+      "/_astro/hooks.DuH2Lfse.js",
+      "/_astro/jsxRuntime.BX0JAaBQ.js",
+      "/_astro/preact.lbME9bd-.js"
+    ],
+    "timing": [
+      [
+        "/bench.css",
+        94,
+        179,
+        true
+      ],
+      [
+        "/_astro/Counter.y62n5da-.js",
+        207,
+        295,
+        true
+      ],
+      [
+        "/_astro/client.DVSJbq48.js",
+        208,
+        297,
+        true
+      ],
+      [
+        "/favicon.ico",
+        221,
+        304,
+        true
+      ],
+      [
+        "/_astro/hooks.DuH2Lfse.js",
+        297,
+        378,
+        true
+      ],
+      [
+        "/_astro/jsxRuntime.BX0JAaBQ.js",
+        297,
+        379,
+        true
+      ],
+      [
+        "/_astro/preact.lbME9bd-.js",
+        298,
+        384,
+        true
+      ]
+    ],
+    "warm": [
+      {
+        "path": "/pair/index.html",
+        "raw": 8428,
+        "bytes": 3092,
+        "hash": "a8efec4794ccd6981b7d2d183ccd906dd5508f786f775c3dac62712bf05c7808",
+        "trace": false
+      }
+    ]
+  },
+  {
+    "p": "svelte",
+    "route": "pair",
+    "files": [
+      {
+        "path": "/pair/index.html",
+        "raw": 4263,
+        "bytes": 1413,
+        "hash": "b8bcd82f11c105889ee072f1f3ad64a0783b028cec0941c372dac06f8aef84cb",
+        "trace": false
+      },
+      {
+        "path": "/bench.css",
+        "raw": 714,
+        "bytes": 427,
+        "hash": "a403f8e3213726e18708130152b41504869912e9e88bf364776d84b5e7ad927a",
+        "trace": false
+      },
+      {
+        "path": "/_app/immutable/entry/start.BW7TndRU.js",
+        "raw": 522,
+        "bytes": 309,
+        "hash": "e0039c9997f7b2bc764cbe2fc6f11ef3924102ef3ac3088c758f706a71ecc3e7",
+        "trace": false
+      },
+      {
+        "path": "/_app/immutable/entry/payload.DSmR2FwN.js",
+        "raw": 65,
+        "bytes": 77,
+        "hash": "b7cba7b44b2397c7d28f7db4a34ec734a985e64ff27d74ddf8d9645cf814f09f",
+        "trace": false
+      },
+      {
+        "path": "/_app/immutable/chunks/Tajvzt7p.js",
+        "raw": 1726,
+        "bytes": 890,
+        "hash": "89806e8c61dffd94607ce512f481bf2dd9b0a782c95d43c16c4838217794768d",
+        "trace": false
+      },
+      {
+        "path": "/_app/immutable/chunks/0hPsAuHx.js",
+        "raw": 37555,
+        "bytes": 13822,
+        "hash": "61e730ad130b89a626c6ce35b53e0b1f29b29d0cac1b35eee005b06a77a19864",
+        "trace": false
+      },
+      {
+        "path": "/_app/immutable/chunks/BTDSd4ch.js",
+        "raw": 37682,
+        "bytes": 14487,
+        "hash": "a361acf6ac9123b55c1ea9d2b39d6bee11f8d3778bd10e43ca02ea84bf85b204",
+        "trace": false
+      },
+      {
+        "path": "/_app/immutable/chunks/CSVhhxZV.js",
+        "raw": 4381,
+        "bytes": 1960,
+        "hash": "88975c1bea276d5fa7d6c2626ee64cb23d9d917cde04df963ebfbd6ab1660dac",
+        "trace": false
+      },
+      {
+        "path": "/_app/immutable/entry/app.mNqH-ip6.js",
+        "raw": 1551,
+        "bytes": 667,
+        "hash": "67470389b7e79a307000c2cea0e99bdea73c085fbb0c3a38c585a74b0d2e55fa",
+        "trace": false
+      },
+      {
+        "path": "/_app/immutable/nodes/0.BukBZXVz.js",
+        "raw": 252,
+        "bytes": 208,
+        "hash": "5a00d71110916d9c4b6962ec369b59b291a36a74e44ee1772b7e1d9c149808b7",
+        "trace": false
+      },
+      {
+        "path": "/_app/immutable/chunks/P3Pd_6ND.js",
+        "raw": 220,
+        "bytes": 196,
+        "hash": "2c55c133304e5e5f2cccfdb0cf7de66d8ee0f14725202fd1533084fe9f2f300e",
+        "trace": false
+      },
+      {
+        "path": "/_app/immutable/nodes/5.GrckQQ4J.js",
+        "raw": 2507,
+        "bytes": 891,
+        "hash": "6357a5c05a07e709fa7f4fef4d73de783b4405c52e1f80c005ab041c12b6b70e",
+        "trace": false
+      },
+      {
+        "path": "/_app/immutable/chunks/BGdQoqvk.js",
+        "raw": 38,
+        "bytes": 58,
+        "hash": "a95e7cfcd0add2e74a2721037333d16448ee68f5fde33db128a8cde79e772659",
+        "trace": false
+      },
+      {
+        "path": "/_app/immutable/chunks/BObNTjnN.js",
+        "raw": 378,
+        "bytes": 285,
+        "hash": "87e3f0717eaf657301cf1ab604b4f5803397ad1909207022ede208a5b0a23ba9",
+        "trace": false
+      },
+      {
+        "path": "/_app/immutable/nodes/1.C6vpnSQZ.js",
+        "raw": 302,
+        "bytes": 235,
+        "hash": "63f7f673a115da580d227738ff1b0946ba1c10a040d967eeaeded8ea3197eb58",
+        "trace": false
+      }
+    ],
+    "paths": [
+      "/pair/index.html",
+      "/bench.css",
+      "/_app/immutable/entry/start.BW7TndRU.js",
+      "/_app/immutable/entry/payload.DSmR2FwN.js",
+      "/_app/immutable/chunks/Tajvzt7p.js",
+      "/_app/immutable/chunks/0hPsAuHx.js",
+      "/_app/immutable/chunks/BTDSd4ch.js",
+      "/_app/immutable/chunks/CSVhhxZV.js",
+      "/_app/immutable/entry/app.mNqH-ip6.js",
+      "/_app/immutable/nodes/0.BukBZXVz.js",
+      "/_app/immutable/chunks/P3Pd_6ND.js",
+      "/_app/immutable/nodes/5.GrckQQ4J.js",
+      "/_app/immutable/chunks/BGdQoqvk.js",
+      "/_app/immutable/chunks/BObNTjnN.js",
+      "/_app/immutable/nodes/1.C6vpnSQZ.js"
+    ],
+    "timing": [
+      [
+        "/bench.css",
+        99,
+        191,
+        true
+      ],
+      [
+        "/_app/immutable/entry/start.BW7TndRU.js",
+        99,
+        193,
+        true
+      ],
+      [
+        "/_app/immutable/entry/payload.DSmR2FwN.js",
+        100,
+        194,
+        true
+      ],
+      [
+        "/_app/immutable/chunks/Tajvzt7p.js",
+        100,
+        195,
+        true
+      ],
+      [
+        "/_app/immutable/chunks/0hPsAuHx.js",
+        100,
+        218,
+        true
+      ],
+      [
+        "/_app/immutable/chunks/BTDSd4ch.js",
+        100,
+        219,
+        true
+      ],
+      [
+        "/_app/immutable/chunks/CSVhhxZV.js",
+        100,
+        280,
+        true
+      ],
+      [
+        "/_app/immutable/entry/app.mNqH-ip6.js",
+        101,
+        277,
+        true
+      ],
+      [
+        "/_app/immutable/nodes/0.BukBZXVz.js",
+        101,
+        277,
+        true
+      ],
+      [
+        "/_app/immutable/chunks/P3Pd_6ND.js",
+        101,
+        279,
+        true
+      ],
+      [
+        "/_app/immutable/nodes/5.GrckQQ4J.js",
+        101,
+        302,
+        true
+      ],
+      [
+        "/_app/immutable/chunks/BGdQoqvk.js",
+        101,
+        303,
+        true
+      ],
+      [
+        "/_app/immutable/chunks/BObNTjnN.js",
+        101,
+        358,
+        true
+      ],
+      [
+        "/favicon.ico",
+        250,
+        360,
+        true
+      ],
+      [
+        "/_app/immutable/nodes/1.C6vpnSQZ.js",
+        290,
+        377,
+        true
+      ]
+    ],
+    "warm": [
+      {
+        "path": "/pair/index.html",
+        "raw": 4263,
+        "bytes": 1413,
+        "hash": "b8bcd82f11c105889ee072f1f3ad64a0783b028cec0941c372dac06f8aef84cb",
+        "trace": false
+      }
+    ]
+  },
+  {
+    "p": "next",
+    "route": "pair",
+    "files": [
+      {
+        "path": "/pair/index.html",
+        "raw": 11312,
+        "bytes": 2699,
+        "hash": "4fe69dd651a1efd174892fde1794efd56049b165afccab4d09fd0a67b2bb5d28",
+        "trace": false
+      },
+      {
+        "path": "/_next/static/chunks/0uyl-6artxdov.js",
+        "raw": 16905,
+        "bytes": 5990,
+        "hash": "d30f2e262e40e8a2fc439a5dbd94f50ca6b58eb91a3ef12069a9b36083eaa64f",
+        "trace": false
+      },
+      {
+        "path": "/bench.css",
+        "raw": 714,
+        "bytes": 427,
+        "hash": "a403f8e3213726e18708130152b41504869912e9e88bf364776d84b5e7ad927a",
+        "trace": false
+      },
+      {
+        "path": "/_next/static/chunks/1w998bag4a2ul.js",
+        "raw": 229533,
+        "bytes": 72258,
+        "hash": "989c48e83987ab77b87d999b5b3408923f680dd405927dcd1cded9c398e515a3",
+        "trace": false
+      },
+      {
+        "path": "/_next/static/chunks/3y4h-25f1pmpn.js",
+        "raw": 188498,
+        "bytes": 51074,
+        "hash": "d88526e040d99669ca225fb06ca2b6a9a39b6663c5094361243c41c76cbab490",
+        "trace": false
+      },
+      {
+        "path": "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+        "raw": 10548,
+        "bytes": 4165,
+        "hash": "8425ce667e25694132262149b9a5bee7399eba67843103caf91300c383bf20d1",
+        "trace": false
+      },
+      {
+        "path": "/_next/static/chunks/12zzghlqdi8c5.js",
+        "raw": 13756,
+        "bytes": 3515,
+        "hash": "94683818262d28049241febb20e91adc31a7dafeb2137a3046e2b3c8a02a8d43",
+        "trace": false
+      },
+      {
+        "path": "/_next/static/chunks/381goqc76ouki.js",
+        "raw": 447,
+        "bytes": 322,
+        "hash": "4921d65c1137867b9b3a6d35acde503c92cae7766cb81667a98ab794905c1fd9",
+        "trace": false
+      }
+    ],
+    "paths": [
+      "/pair/index.html",
+      "/_next/static/chunks/0uyl-6artxdov.js",
+      "/bench.css",
+      "/_next/static/chunks/1w998bag4a2ul.js",
+      "/_next/static/chunks/3y4h-25f1pmpn.js",
+      "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+      "/_next/static/chunks/12zzghlqdi8c5.js",
+      "/_next/static/chunks/381goqc76ouki.js"
+    ],
+    "timing": [
+      [
+        "/_next/static/chunks/0uyl-6artxdov.js",
+        97,
+        207,
+        true
+      ],
+      [
+        "/_next/static/chunks/1w998bag4a2ul.js",
+        98,
+        300,
+        true
+      ],
+      [
+        "/_next/static/chunks/turbopack-2lihmh2pdnr2x.js",
+        98,
+        203,
+        true
+      ],
+      [
+        "/_next/static/chunks/3y4h-25f1pmpn.js",
+        98,
+        283,
+        true
+      ],
+      [
+        "/bench.css",
+        98,
+        186,
+        true
+      ],
+      [
+        "/_next/static/chunks/12zzghlqdi8c5.js",
+        98,
+        204,
+        true
+      ],
+      [
+        "/_next/static/chunks/381goqc76ouki.js",
+        98,
+        270,
+        true
+      ],
+      [
+        "/favicon.ico",
+        414,
+        503,
+        true
+      ]
+    ],
+    "warm": [
+      {
+        "path": "/pair/index.html",
+        "raw": 11312,
+        "bytes": 2699,
+        "hash": "4fe69dd651a1efd174892fde1794efd56049b165afccab4d09fd0a67b2bb5d28",
+        "trace": false
+      }
+    ]
+  },
+  {
+    "p": "nuxt",
+    "route": "pair",
+    "files": [
+      {
+        "path": "/pair/index.html",
+        "raw": 3578,
+        "bytes": 1309,
+        "hash": "268f1670ded9fa5329ea1f77861731fa06e259f81c4d3cb31f2f7708b21a3bda",
+        "trace": false
+      },
+      {
+        "path": "/bench.css",
+        "raw": 714,
+        "bytes": 427,
+        "hash": "a403f8e3213726e18708130152b41504869912e9e88bf364776d84b5e7ad927a",
+        "trace": false
+      },
+      {
+        "path": "/pair/_payload.json",
+        "raw": 120,
+        "bytes": 128,
+        "hash": "9e8c719bae46774fed8adb78dc260104fff1e7608359a13e6512cb8e660841c2",
+        "trace": false
+      },
+      {
+        "path": "/_nuxt/DI3SPBBF.js",
+        "raw": 169146,
+        "bytes": 61918,
+        "hash": "d6b458d6e70142c7a5714fe6f2d07288c5713be79715c8d6b563f3ad6830c22e",
+        "trace": false
+      },
+      {
+        "path": "/_nuxt/2NoPBHqm.js",
+        "raw": 2511,
+        "bytes": 901,
+        "hash": "daba814da5e2f1d9343d1f2f4e222fbd17d3eda279bf15d411449652824a9362",
+        "trace": false
+      },
+      {
+        "path": "/_nuxt/BVFRVFAa.js",
+        "raw": 369,
+        "bytes": 291,
+        "hash": "7732154253ce9bfd8a54e7716c6aa3384e607a06b86112d570fa9d24f3d8bc46",
+        "trace": false
+      }
+    ],
+    "paths": [
+      "/pair/index.html",
+      "/bench.css",
+      "/pair/_payload.json",
+      "/_nuxt/DI3SPBBF.js",
+      "/_nuxt/2NoPBHqm.js",
+      "/_nuxt/BVFRVFAa.js"
+    ],
+    "timing": [
+      [
+        "/bench.css",
+        95,
+        188,
+        true
+      ],
+      [
+        "/pair/_payload.json",
+        95,
+        189,
+        true
+      ],
+      [
+        "/_nuxt/DI3SPBBF.js",
+        96,
+        242,
+        true
+      ],
+      [
+        "/_nuxt/2NoPBHqm.js",
+        96,
+        191,
+        true
+      ],
+      [
+        "/_nuxt/BVFRVFAa.js",
+        96,
+        193,
+        true
+      ],
+      [
+        "/favicon.ico",
+        269,
+        353,
+        true
+      ]
+    ],
+    "warm": [
+      {
+        "path": "/pair/index.html",
+        "raw": 3578,
+        "bytes": 1309,
+        "hash": "268f1670ded9fa5329ea1f77861731fa06e259f81c4d3cb31f2f7708b21a3bda",
+        "trace": false
+      }
+    ]
+  },
+  {
+    "p": "packed",
+    "route": "pair",
+    "files": [
+      {
+        "path": "/pair/index.html",
+        "raw": 2881,
+        "bytes": 989,
+        "hash": "2625dd3007b4d305c38cc459488a59ec312ce69b52e3a2b9c3ecff15d6ab78a8",
+        "trace": false
+      },
+      {
+        "path": "/bench.css",
+        "raw": 714,
+        "bytes": 427,
+        "hash": "a403f8e3213726e18708130152b41504869912e9e88bf364776d84b5e7ad927a",
+        "trace": false
+      },
+      {
+        "path": "/pair/packed.js",
+        "raw": 3616,
+        "bytes": 1774,
+        "hash": "e4201f0f82f5ef21d64c686306a718f042b44acc3f12f19384280ea33bf10280",
+        "trace": false
+      }
+    ],
+    "paths": [
+      "/pair/index.html",
+      "/bench.css",
+      "/pair/packed.js"
+    ],
+    "timing": [
+      [
+        "/bench.css",
+        99,
+        184,
+        true
+      ],
+      [
+        "/pair/packed.js",
+        99,
+        186,
+        true
+      ],
+      [
+        "/favicon.ico",
+        224,
+        310,
+        true
+      ]
+    ],
+    "warm": [
+      {
+        "path": "/pair/index.html",
+        "raw": 2881,
+        "bytes": 989,
+        "hash": "2625dd3007b4d305c38cc459488a59ec312ce69b52e3a2b9c3ecff15d6ab78a8",
+        "trace": false
+      }
+    ]
+  },
+  {
+    "p": "inline",
+    "route": "pair",
+    "files": [
+      {
+        "path": "/pair/index.html",
+        "raw": 6481,
+        "bytes": 2710,
+        "hash": "7ba56b50daa80b17492b2e65bf7c98eec8358e8949c2f97bbf53d757919cc786",
+        "trace": false
+      },
+      {
+        "path": "/bench.css",
+        "raw": 714,
+        "bytes": 427,
+        "hash": "a403f8e3213726e18708130152b41504869912e9e88bf364776d84b5e7ad927a",
+        "trace": false
+      }
+    ],
+    "paths": [
+      "/pair/index.html",
+      "/bench.css"
+    ],
+    "timing": [
+      [
+        "/bench.css",
+        89,
+        178,
+        true
+      ],
+      [
+        "/favicon.ico",
+        218,
+        300,
+        true
+      ]
+    ],
+    "warm": [
+      {
+        "path": "/pair/index.html",
+        "raw": 6481,
+        "bytes": 2710,
+        "hash": "7ba56b50daa80b17492b2e65bf7c98eec8358e8949c2f97bbf53d757919cc786",
+        "trace": false
+      }
+    ]
+  }
+]

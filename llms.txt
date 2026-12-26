@@ -1,0 +1,32 @@
+# ralts
+
+> Ralts is a TypeScript-first static site framework. Build-time TSX pages emit HTML. Explicit client functions attach behavior to individual roots. No request-time server is required.
+
+The package is unpublished. Use Node 24, Bun and a locally built archive from this repository. TypeScript projects extend `ralts/tsconfig.json`. A consumer runs `bun run ralts build --check` and deploys the contents of `_site/`. The framework checkout itself uses `bun run build` to compile the CLI.
+
+## Author a site
+
+- [First site](https://raw.githubusercontent.com/mateocabanal/ralts/main/docs/getting-started.md) — exact installation, tsconfig, page and component files.
+- [Public API](https://raw.githubusercontent.com/mateocabanal/ralts/main/docs/reference.md) — exported types, runtime functions, CLI, configuration and defaults.
+- [Components](https://raw.githubusercontent.com/mateocabanal/ralts/main/docs/components.md) — activation modes, DOM updates, state tracking and disposal.
+- [Build and deployment](https://raw.githubusercontent.com/mateocabanal/ralts/main/docs/build.md) — loaders, programmatic builds, gzip accounting, URL prefixes and GitHub Pages.
+- [Migration and troubleshooting](https://raw.githubusercontent.com/mateocabanal/ralts/main/docs/troubleshooting.md) — upgrade steps and failure diagnosis.
+
+## Authoring rules
+
+- Default-export a full document from `pages/*.tsx`. Keep reusable components outside `pages/`. Use the supplied `base` for public URLs.
+- Start a named exported synchronous function body with `"use client"`. Render one native root. Pass public JSON and select at most one activation directive per invocation.
+- Put callbacks in the client function. Update a typed ref from a listener or an effect. State changes do not rerender a component. Register resources in `useMount` and return cleanup.
+- Import optional state from `ralts/state` and the Node build API from `ralts/build`. Keep Node imports out of client modules.
+
+## Maintain the framework
+
+- [Repository instructions](https://raw.githubusercontent.com/mateocabanal/ralts/main/AGENTS.md) — source map, commands and test selection.
+- [Architecture](https://raw.githubusercontent.com/mateocabanal/ralts/main/docs/design.md) — follow a page from discovery through activation and cleanup.
+- [Package exports](https://raw.githubusercontent.com/mateocabanal/ralts/main/package.json) — authoritative entry points.
+- [Checked TSX examples](https://raw.githubusercontent.com/mateocabanal/ralts/main/tests/types/authoring.tsx) — accepted and rejected patterns.
+
+## Optional
+
+- [Cache demo](https://raw.githubusercontent.com/mateocabanal/ralts/main/examples/site/pages/cache.tsx) — two eager roots and a deferred inspector.
+- [Performance results](https://raw.githubusercontent.com/mateocabanal/ralts/main/benchmarks/findings.md) — controlled comparisons and their scope.

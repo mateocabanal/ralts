@@ -1,0 +1,12 @@
+html { color: #23221e; background: #f8f6ee; font: 18px/1.55 system-ui, sans-serif; }
+main { width: min(34rem, 88vw); margin: 12vh auto; }
+small { letter-spacing: .08em; font: bold .85rem monospace; }
+h1 { font-size: clamp(2rem, 5vw, 3.6rem); letter-spacing: -.055em; line-height: 1.03; }
+h2 { font-size: 1.4rem; margin: 2rem 0 0; }
+section { display: flex; flex-wrap: wrap; align-items: center; gap: 1em; padding: .8em 0; border-bottom: 1px solid #cbc8bd; }
+button, input { font: inherit; padding: .3em .7em; border: 1px solid; border-radius: .3em; }
+input { width: 6em; }
+button { cursor: pointer; background: #114d3f; color: white; }
+button:disabled { opacity: .6; cursor: wait; }
+a { color: #114d3f; display: block; margin-top: 2em; }
+output { font: bold 1rem monospace; }

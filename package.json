@@ -1,0 +1,63 @@
+{
+  "name": "ralts",
+  "version": "0.0.0",
+  "private": true,
+  "sideEffects": false,
+  "description": "A TypeScript-first static framework for TSX pages and independently activated components.",
+  "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mateocabanal/ralts.git"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "docs",
+    "llms.txt",
+    "tsconfig.site.json"
+  ],
+  "bin": {
+    "ralts": "./dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./jsx-runtime": {
+      "types": "./dist/jsx-runtime.d.ts",
+      "import": "./dist/jsx-runtime.js"
+    },
+    "./jsx-dev-runtime": {
+      "types": "./dist/jsx-runtime.d.ts",
+      "import": "./dist/jsx-runtime.js"
+    },
+    "./build": {
+      "types": "./dist/compiler/index.d.ts",
+      "import": "./dist/compiler/index.js"
+    },
+    "./state": {
+      "types": "./dist/runtime/state.d.ts",
+      "import": "./dist/runtime/state.js"
+    },
+    "./tsconfig.json": "./tsconfig.site.json"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "check": "bun run build && node dist/cli.js check examples/site && node dist/cli.js check tests/types",
+    "demo": "bun run build && node dist/cli.js build examples/site",
+    "test": "bun run check && node --test tests/*.test.mjs",
+    "test:browser": "bun run demo && node tests/browser.mjs"
+  },
+  "dependencies": {
+    "@lumeland/ssx": "0.1.16",
+    "esbuild": "0.28.2",
+    "typescript": "6.0.3"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.12"
+  }
+}

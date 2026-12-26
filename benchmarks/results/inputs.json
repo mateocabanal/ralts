@@ -1,0 +1,30 @@
+{
+  "framework": "0.0.0",
+  "compiledModules": {
+    "cli.js": "8a6fcf8e80fe8eefd27d3c6c72807b633a3945959aab74d2f5ea7c92a5b10d70",
+    "compiler/browser.js": "adb4ef535a2778a9682189fe630b00878c205a7fda41996311e54ecc4ce93245",
+    "compiler/config.js": "b8bdefa5ce80696739a7c956f601d96f15b31e6f28ab60bd10eefa3e322de38e",
+    "compiler/function.js": "fcbffbd8ec03be342dd218fddefd6e3c2582e1089a02aa49855416af199d89ae",
+    "compiler/index.js": "16ab8c524da34fb3552aa2ad043205637494117eaf00314f129fcd796a48abfa",
+    "compiler/mark.js": "baed27c4159bdb0051e266fd7184599f41f14bf35e7230a47a14925c53d84980",
+    "compiler/modules.js": "371b6f3fcb7978fcbc5e24ec3fe93894fcfc116cbdc20df6da09a88712149794",
+    "compiler/render.js": "ea3aef06bbe3110355fa1cd2003450c1c8562aa25564b98fddeba788fed8e285",
+    "compiler/sources.js": "d0ffa42ac5477a0dc3f72fe66873179c42437f413f0f8e72c8e020aa805ed919",
+    "compiler/split.js": "1e6425aacc69c54b59e96733a73123a9e3526ebca740abf8d00383603a9fe36a",
+    "html.js": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881",
+    "index.js": "2dbbbaf9dd75b432c6449ab9cefcf6086d31da8f95a660d5eb0dd0eb6e750afc",
+    "jsx-runtime.js": "0b7d746dc2352ce743eb8a801b6462a970d888b9c081dde7c1ee2716320588f7",
+    "runtime/activation.js": "48b9ccefe1930b13486302fa7e9412f73b9ec2ebd7b32d48b326c0bb9b4b3052",
+    "runtime/bind.js": "76ca5d2e885b790342b00c25a3a8cf95fa613bdbe2a3a97039de7f270433259a",
+    "runtime/html.js": "dfcd8b2bbfde1c0a2e8e84e2955b5b93151d2f77bb096bd5da6ba3629b7d1236",
+    "runtime/lifecycle.js": "5631acfe91f778d66e64f55cd4bf4f59d48331f29d3d9edfc4121d0a5304e3f2",
+    "runtime/only.js": "1d4a22509c05484bb7b0095fa712c7c6665d73baa7495f5879ea067dd409ae8e",
+    "runtime/ref.js": "d571a4049fbf129ba95f91d4a6139a44b1e040951610d1254f58a890d5250359",
+    "runtime/start.js": "dca628f969f069c30d74ddda7db73a17576f9f14eca1e40bb0dfa1628d5d30c0",
+    "runtime/state.js": "854077f009ef63aa2339c86eb5f547273486ffa2b83f711b09688994eb016ccc",
+    "runtime/tree.js": "e58cdf58458870a75e084b1421553c21d6ab6ded64045cc097b8c2a267ddc5a7",
+    "types.js": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+  },
+  "dependencies": "bb4f8fbca577e1a5aca76b2abed738b4273fcb8ed2746e3505077f47e5b9e6bb",
+  "frameworkDependencies": "8f1efe715225972cf13fdf506baacd9f7bd1d9609ce0acd61226a5fcaf469b59"
+}

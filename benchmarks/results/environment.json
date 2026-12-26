@@ -1,0 +1,56 @@
+{
+  "when": "2026-12-26T14:23:42.433Z",
+  "node": "v24.19.0",
+  "chrome": "159.0.8154.113",
+  "os": [
+    "darwin",
+    "27.0.0",
+    "arm64"
+  ],
+  "chip": "Apple M2",
+  "cores": 8,
+  "ram": 17179869184,
+  "cpu": 4,
+  "profile": {
+    "latency": 80,
+    "downloadThroughput": 1250000,
+    "uploadThroughput": 500000,
+    "offline": false
+  },
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "rounds": 7,
+  "overhead": {
+    "pair": {
+      "raw": 232,
+      "gzip": 70
+    },
+    "many": {
+      "raw": 14981,
+      "gzip": 505
+    }
+  },
+  "packages": {
+    "astro": "7.5.3",
+    "@astrojs/preact": "6.1.7",
+    "preact": "11.3.0",
+    "preact-render-to-string": "^6.7.0",
+    "next": "16.5.3",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "svelte": "5.63.0",
+    "@sveltejs/kit": "3.7.0",
+    "@sveltejs/adapter-static": "4.0.2",
+    "@sveltejs/vite-plugin-svelte": "7.4.0",
+    "vite": "8.4.6",
+    "nuxt": "4.7.1",
+    "vue": "3.5.48",
+    "playwright-core": "1.66.1",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
+    "typescript": "6.0.3",
+    "esbuild": "0.28.2"
+  }
+}
