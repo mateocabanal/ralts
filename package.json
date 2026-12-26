@@ -1,6 +1,6 @@
 {
   "name": "ralts",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "private": true,
   "sideEffects": false,
   "description": "A TypeScript-first static framework for TSX pages and independently activated components.",
@@ -46,11 +46,12 @@
     "./tsconfig.json": "./tsconfig.site.json"
   },
   "scripts": {
-    "build": "tsc -p tsconfig.json",
+    "build": "tsc -p tsconfig.json && tsc -p packages/create-ralts",
     "check": "bun run build && node dist/cli.js check examples/site && node dist/cli.js check tests/types",
     "demo": "bun run build && node dist/cli.js build examples/site",
     "test": "bun run check && node --test tests/*.test.mjs",
-    "test:browser": "bun run demo && node tests/browser.mjs"
+    "test:browser": "bun run demo && node tests/browser.mjs && node --test tests/serve.mjs",
+    "pack:release": "bun run build && node scripts/pack-release.mjs"
   },
   "dependencies": {
     "@lumeland/ssx": "0.1.16",

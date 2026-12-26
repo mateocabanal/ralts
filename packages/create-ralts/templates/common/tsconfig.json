@@ -1,0 +1,5 @@
+{
+  "extends": "ralts/tsconfig.json",
+  "compilerOptions": { "types": ["node"] },
+  "include": ["pages", "components", "ralts.config.ts"]
+}

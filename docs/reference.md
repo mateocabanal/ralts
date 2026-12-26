@@ -4,6 +4,10 @@
 
 Ralts is an ESM package. Use `import type` for type-only imports. The public entry points below match the [package exports](../package.json). Internal modules under `src/` and `dist/` can change independently.
 
+## Create a project
+
+Use [create-ralts](../packages/create-ralts/README.md) to generate a new project. The commands below run inside a site that already has Ralts installed.
+
 ## CLI
 
 Invoke the local binary with `bun run ralts` in a consumer project. From this framework checkout use `node dist/cli.js` after `bun run build`.
@@ -11,14 +15,20 @@ Invoke the local binary with `bun run ralts` in a consumer project. From this fr
 ```text
 ralts --help
 ralts check [root]
+ralts dev [root] [--port 4321]
+ralts preview [root] [--port 4321]
 ralts build [root] [--base /repo/] [--check]
 ```
 
 | Command | Executes site code | Writes output | Behavior |
 | --- | --- | --- | --- |
+| `dev` | Yes | `_site/` | Build, watch files, rebuild and reload connected pages |
+| `preview` | No | No | Serve the existing build at its recorded base |
 | `check` | No | No | Runs TypeScript with the project's tsconfig and no emit |
 | `build` | Yes | `_site/` | Loads the config, compiles, renders and checks budgets |
 | `build --check` | Only after a successful type check | `_site/` | Checks first, then builds |
+
+Both servers listen on `127.0.0.1`. The default port is 4321. Use `--port 0` to select an available port. The development server injects a reload script into HTML responses only. Use `preview` for transfer measurements and zero-JS checks. If a rebuild fails, the last good output remains available.
 
 The project directory defaults to the current working directory and precedes any flags. `--base` overrides the configured prefix. A failed check or build returns a nonzero status. TypeScript only checks files covered by the site's tsconfig. Generated loader strings are compiled during the build.
 

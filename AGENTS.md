@@ -17,6 +17,8 @@ bun run test
 
 | Task | Inspect first | Focused check after `bun run build` |
 | --- | --- | --- |
+| Project generator, templates | [Generator](packages/create-ralts/src/cli.ts), [templates](packages/create-ralts/templates) | `node --test tests/create.test.mjs` |
+| Development and preview servers | [Server](src/serve.ts) | `node --test tests/serve.mjs` |
 | CLI, checked builds, config discovery | [CLI](src/cli.ts), [config types](src/compiler/config.ts) | `node --test tests/cli.test.mjs` |
 | Routes, asset prefixes, staging, budget failures | [Builder](src/compiler/index.ts), [linker](src/compiler/browser.ts) | `node --test tests/build.test.mjs` |
 | Loader support | [Sources](src/compiler/sources.ts) | `node --test tests/loaders.test.mjs` |
@@ -44,6 +46,10 @@ To get that dependency in a fresh checkout use `(cd benchmarks && npm ci --ignor
 - Validate values at the JSON boundary even when TypeScript accepts a shape. Keep build-only data and server paths out of serialized client props.
 - Preserve public prefixes, eager-only preloads, per-import budget accounting, and the last good output when a build fails. An unknown output directory may contain user files.
 - Keep site-specific editors, storage integrations, virtual filesystems and deployment adapters in applications. See [architecture](docs/design.md) for extension points.
+
+## Generator packaging
+
+The framework and [create-ralts](packages/create-ralts/README.md) share a version. The generator has its own TypeScript entry and no runtime dependencies. `bun run pack:release` compiles both and writes the two GitHub release assets to `artifacts/`. Generated projects depend on the versioned framework asset. Verify both installers, including their lockfiles, before announcing a release. Keep templates under `packages/create-ralts/templates/` and generated output out of source control.
 
 ## Documenting changes
 

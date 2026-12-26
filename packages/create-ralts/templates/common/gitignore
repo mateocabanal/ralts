@@ -1,0 +1,8 @@
+node_modules/
+_site/
+.ralts-*/
+*.log
+.DS_Store
+.env
+.env.*
+!.env.example

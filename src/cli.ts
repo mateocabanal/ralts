@@ -6,7 +6,7 @@ import { fileURLToPath, pathToFileURL } from "node:url";
 import { build, type Config } from "./compiler/index.js";
 import { basePath } from "./compiler/config.js";
 
-const usage = "Usage: ralts check [root] | ralts build [root] [--base /repo/] [--check]";
+const usage = "Usage: ralts check [root] | ralts build [root] [--base /repo/] [--check] | ralts dev [root] [--port 4321] | ralts preview [root] [--port 4321]";
 
 function check(root: string) {
   const tsc = fileURLToPath(import.meta.resolve("typescript/bin/tsc"));
@@ -17,8 +17,15 @@ function check(root: string) {
 
 async function main([command, ...args]: string[]) {
   if (command === "--help") return console.log(usage);
-  if (command !== "build" && command !== "check") throw Error(usage);
   const root = resolve(args[0] && !args[0].startsWith("--") ? args.shift()! : ".");
+  if (command === "dev" || command === "preview") {
+    if (args.length && (args.length !== 2 || args[0] !== "--port" || !/^\d+$/.test(args[1]))) throw Error(usage);
+    const port = Number(args[1] ?? 4321);
+    if (port > 65535) throw Error("Expected a port between 0 and 65535.");
+    const { serve } = await import("./serve.js");
+    return serve(root, port, command === "dev");
+  }
+  if (command !== "build" && command !== "check") throw Error(usage);
   if (command === "check" && args.length) throw Error(usage);
   let verify = command === "check";
   let base: Config["base"];

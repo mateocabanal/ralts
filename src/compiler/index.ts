@@ -83,7 +83,7 @@ export async function build(options: BuildOptions = {}): Promise<BuildResult> {
     }
     for (const [file, data] of assets) await put(file, data);
     await put(".nojekyll", "");
-    await put("ralts.json", JSON.stringify({ format, pages: report }, null, 2));
+    await put("ralts.json", JSON.stringify({ format, base, pages: report }, null, 2));
     const dir = join(root, "public");
     if (existsSync(dir)) for (const file of await readdir(dir, { recursive: true, withFileTypes: true })) {
       if (file.isSymbolicLink()) throw Error("Unsupported link in public/ " + file.name);

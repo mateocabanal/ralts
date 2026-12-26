@@ -15,7 +15,7 @@ The new name covers the checkout, package, CLI, config, internal browser markers
 | `_site/mreact.json` | `_site/ralts.json` |
 | `MREACT_PLAYWRIGHT`, `MREACT_ROOT` | `RALTS_PLAYWRIGHT`, `RALTS_ROOT` |
 
-1. Pack the checkout and install the [local archive](getting-started.md#1-pack-the-framework). Remove the old dependency and update the lockfile.
+1. Pack the checkout and install the [local archive](getting-started.md#pack-the-framework). Remove the old dependency and update the lockfile.
 2. Rename the config. Update imports, package scripts, tsconfig, editor settings, JSX module augmentations and CI commands. If only the old config is present, the CLI stops so the previous base and budgets cannot be silently lost.
 3. Run a checked build. The builder recognizes the old `mreact-static-v1` manifest when no new manifest exists. A successful build replaces it with `ralts-static-v1`. An unknown current stamp still blocks replacement.
 4. Update any tooling that consumes the manifest. Prefer role and label selectors to generated `data-ralts-*` attributes. Test the deployment prefix, keyboard input and deferred requests before publishing.

@@ -68,7 +68,7 @@ Run `node build.ts` from the site root on Node 24. Add `"build.ts"` to the site'
 
 ## Read the byte report
 
-Every successful build writes `_site/ralts.json`. The CLI prints the same route rows. For example, the [cache demo](../examples/site/pages/cache.tsx) has two eager counters and an interaction-triggered inspector.
+Every successful build writes `_site/ralts.json` with the output format, deployment prefix and route reports. The CLI prints the same route rows. For example, the [cache demo](../examples/site/pages/cache.tsx) has two eager counters and an interaction-triggered inspector.
 
 | Field | How to interpret it |
 | --- | --- |
@@ -83,21 +83,19 @@ Budgets apply per route to `initial` and to each entry in `deferred`. A failed b
 
 ## Preview a project subpath
 
-A prefix changes URLs, while `_site/` keeps the same directory layout. Mount the output under the same path locally. From the site root run the following in a POSIX shell.
+A prefix changes URLs, while `_site/` keeps the same directory layout. From a site with Bun run the following. The preview server uses the prefix recorded in the build manifest.
 
 ```sh
 bun run ralts build --check --base /notes/
-preview=$(mktemp -d)
-ln -s "$PWD/_site" "$preview/notes"
-python3 -m http.server 8080 --bind 127.0.0.1 --directory "$preview"
+bun run ralts preview --port 8080
 ```
 
-Visit [the nested URL directly](http://127.0.0.1:8080/notes/lab/). Refresh it, operate the counter and follow the link back home. Confirm scripts and styles load under `/notes/`. Stop the server with Ctrl+C, then run `unlink "$preview/notes" && rmdir "$preview"` in that shell.
+Visit [the nested URL directly](http://127.0.0.1:8080/notes/lab/). Refresh it, operate the counter and follow the link back home. Confirm scripts and styles load under `/notes/`. Stop the server with Ctrl+C. In an npm starter with the same base configured, run `npm run build` and `npm run preview -- --port 8080`.
 
 ## Publish to GitHub Pages
 
 Choose the prefix from the site's public URL. A site served at the domain root uses `/`. For a [project site](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages) at `https://owner.github.io/notes/`, use `/notes/`. Build with `--check` and the chosen prefix.
 
-Configure your existing [Pages deployment workflow](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages) to upload the contents of `_site/` as the site artifact. Its root should contain `index.html`. Include `.nojekyll` when copying the files. A CI runner needs access to your packaged dependency. A relative archive path on a developer laptop works there only if the runner also creates or receives that archive at the expected path.
+Configure your existing [Pages deployment workflow](https://docs.github.com/en/pages/getting-started-with-github-pages/using-custom-workflows-with-github-pages) to upload the contents of `_site/` as the site artifact. Its root should contain `index.html`. Include `.nojekyll` when copying the files. Generated sites pin the dependency to a public GitHub release. Commit the generated lockfile so CI uses the same archive. A CI runner needs access to your packaged dependency. A relative archive path on a developer laptop works there only if the runner also creates or receives that archive at the expected path.
 
 Open the deployed page directly and check one nested route with JavaScript enabled and disabled. No Node process is needed after upload.

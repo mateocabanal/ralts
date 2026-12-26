@@ -6,9 +6,31 @@ Write a page as an async TSX function. Ralts runs it at build time and writes a 
 
 [Build your first site](docs/getting-started.md) · [API reference](docs/reference.md) · [For agents](llms.txt) · [Benchmarks](benchmarks/findings.md)
 
-## Try it locally
+## Create a site
 
-Use Node 24, Bun and a local static file server. The npm package is unpublished. Install from a local archive for use in another project.
+Use Node 24 or newer. Pick one runner. The generator installs the matching framework from [GitHub Releases](https://github.com/mateocabanal/ralts/releases/tag/v0.1.0).
+
+**npm**
+
+```sh
+npx https://github.com/mateocabanal/ralts/releases/download/v0.1.0/create-ralts.tgz my-app
+cd my-app
+npm run dev
+```
+
+**Bun**
+
+```sh
+bunx create-ralts@https://github.com/mateocabanal/ralts/releases/download/v0.1.0/create-ralts.tgz my-app
+cd my-app
+bun run dev
+```
+
+Open the printed URL and edit `pages/index.tsx`. Omit `my-app` for interactive setup. Add `--template minimal` for a single static page, or `--base /notes/` for a GitHub Pages project. Run `npm run build` or `bun run build` to generate `_site/`. [All starter options](packages/create-ralts/README.md).
+
+## Run the repository demo
+
+The checkout includes a separate two-page example. Use Node 24 and Bun.
 
 ```sh
 git clone https://github.com/mateocabanal/ralts.git

@@ -4,7 +4,25 @@
 
 Build a two-page site. The home page runs only at build time. The lab page adds a button that counts bytes. Both pages work under a URL prefix such as `/notes/`.
 
-## 1. Pack the framework
+## 1. Create the project
+
+Use Node 24 or newer. Pick one command to create a minimal TypeScript site. Both install the matching Ralts release and create the configuration shown in step 2.
+
+```sh
+npx https://github.com/mateocabanal/ralts/releases/download/v0.1.0/create-ralts.tgz notes --template minimal
+```
+
+```sh
+bunx create-ralts@https://github.com/mateocabanal/ralts/releases/download/v0.1.0/create-ralts.tgz notes --template minimal
+```
+
+Then run `cd notes` and create a `components` directory. Replace the generated home page with the example in step 3. Add a new page in step 4. The default starter also includes an interactive example if you want to skip straight to editing.
+
+### Alternative for framework developers
+
+Build from a local checkout if you are testing changes to Ralts itself.
+
+#### Pack the framework
 
 Use Node 24 and Bun. Start in a directory where you can create two sibling folders. If you already have the checkout, start at `cd ralts`.
 
@@ -18,14 +36,14 @@ cd ..
 mkdir -p notes/pages notes/components
 cd notes
 printf '%s\n' '{"name":"notes","private":true,"type":"module"}' > package.json
-bun add ../ralts/ralts-0.0.0.tgz
+bun add ../ralts/ralts-0.1.0.tgz
 ```
 
 This installs the compiled framework, its declarations, the CLI and the TypeScript preset. The package name on a public registry may refer to unrelated software. Use the archive from this checkout.
 
 ## 2. Configure TypeScript
 
-Create this file in `notes/`. The preset supplies strict checking and the JSX runtime. If you later import Node built-ins from your pages, install `@types/node` as a dev dependency and add `"compilerOptions": { "types": ["node"] }`.
+Check this file in `notes/`, or create it if you installed from a local checkout. The preset supplies strict checking and the JSX runtime. If you later import Node built-ins from your pages, install `@types/node` as a dev dependency and add `"compilerOptions": { "types": ["node"] }`.
 
 **`tsconfig.json`**
 
@@ -111,19 +129,19 @@ export default function Lab({ base }: PageContext) {
 
 ## 5. Check, build and inspect
 
-From `notes/` run the installed CLI, then serve its output. Python is just a convenient local file server.
+From `notes/` build the site and serve the exact output locally. Use `npm run` in place of `bun run` with npm. For a manual checkout install, run `bun run ralts build --check` and `bun run ralts preview --port 8080` instead.
 
 ```sh
-bun run ralts build --check
+bun run build
 cat _site/ralts.json
-python3 -m http.server 8080 --bind 127.0.0.1 --directory _site
+bun run preview --port 8080
 ```
 
 1. Open [the home page](http://127.0.0.1:8080/). Its entry in `ralts.json` should show `initial: 0` and `total: 0`.
 2. Follow **Count bytes**. The browser should show **0 bytes** before the first click and **128 bytes** after two clicks.
 3. Reload [the lab](http://127.0.0.1:8080/lab/) with JavaScript disabled. The output is still there. The button stays disabled until its listener can run.
 
-The build command runs once. Rebuild and refresh after editing a file. Stop the preview server with Ctrl+C.
+Stop the preview server with Ctrl+C. Use `npm run dev` or `bun run dev` in a generated site to rebuild and reload automatically while editing.
 
 ## Next experiment
 

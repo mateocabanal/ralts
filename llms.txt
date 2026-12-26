@@ -2,10 +2,11 @@
 
 > Ralts is a TypeScript-first static site framework. Build-time TSX pages emit HTML. Explicit client functions attach behavior to individual roots. No request-time server is required.
 
-The package is unpublished. Use Node 24, Bun and a locally built archive from this repository. TypeScript projects extend `ralts/tsconfig.json`. A consumer runs `bun run ralts build --check` and deploys the contents of `_site/`. The framework checkout itself uses `bun run build` to compile the CLI.
+Use Node 24 or newer. Scaffold with `npx --yes https://github.com/mateocabanal/ralts/releases/download/v0.1.0/create-ralts.tgz my-app` or `bunx create-ralts@https://github.com/mateocabanal/ralts/releases/download/v0.1.0/create-ralts.tgz my-app`. The generated site pins the matching GitHub archive. Avoid the unrelated npm package named `ralts`. Run `npm run dev` or `bun run dev` in the site. TypeScript projects extend `ralts/tsconfig.json`. A consumer runs `bun run ralts build --check` and deploys the contents of `_site/`. The framework checkout itself uses `bun run build` to compile the CLI.
 
 ## Author a site
 
+- [Generator](https://raw.githubusercontent.com/mateocabanal/ralts/main/packages/create-ralts/README.md) — templates, flags and noninteractive use.
 - [First site](https://raw.githubusercontent.com/mateocabanal/ralts/main/docs/getting-started.md) — exact installation, tsconfig, page and component files.
 - [Public API](https://raw.githubusercontent.com/mateocabanal/ralts/main/docs/reference.md) — exported types, runtime functions, CLI, configuration and defaults.
 - [Components](https://raw.githubusercontent.com/mateocabanal/ralts/main/docs/components.md) — activation modes, DOM updates, state tracking and disposal.
